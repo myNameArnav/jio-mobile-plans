@@ -1,0 +1,5332 @@
+{
+  "meta": {
+    "uniqueVouchers": 66,
+    "regulatoryDocumentDate": "2026-04-30",
+    "excludedFamilies": [
+      "International roaming, ISD, in-flight, and international Wi-Fi calling",
+      "4G feature-phone plans and add-ons",
+      "BSNL regional ICR plans",
+      "JioSaavn-only subscriptions",
+      "Top-up vouchers",
+      "JioLink vouchers"
+    ]
+  },
+  "plans": [
+    {
+      "id": "1019501",
+      "name": "MRP 11",
+      "price": 11,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "1 Hour",
+        "days": 0.041666666666666664,
+        "hours": 1
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 10,
+        "extraGb": 0,
+        "highSpeedLabel": "10 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "1 Hour"
+        },
+        {
+          "label": "Total Data",
+          "value": "10 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "10 GB"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data (10GB High Speed Data, thereafter unlimited at 64Kbps). Validity: 1 Hour",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019863",
+      "name": "MRP 19",
+      "price": 19,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "1 Day",
+        "days": 1,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 1,
+        "extraGb": 0,
+        "highSpeedLabel": "1 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "1 Day"
+        },
+        {
+          "label": "Total Data",
+          "value": "1 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1 GB"
+        }
+      ],
+      "description": "Benefits: Unlimited Data (1GB High Speed Data, thereafter unlimited at 64Kbps). Validity: 1Day",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019864",
+      "name": "MRP 29",
+      "price": 29,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "2 Days",
+        "days": 2,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 2,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "2 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "2 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB"
+        }
+      ],
+      "description": "Benefits: Unlimited Data (2GB High Speed Data, thereafter unlimited at 64Kbps). Validity: 2Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031036",
+      "name": "MRP 39",
+      "price": 39,
+      "kind": "addon",
+      "usageModel": "daily",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "3 Days",
+        "days": 3,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 3,
+        "totalGb": 9,
+        "extraGb": 0,
+        "highSpeedLabel": "3 GB/Day",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "3 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "9 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "3 GB/Day"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data( 3GB/Day 4G/5G data thereafter unlimited at 64Kbps). Validity: 3 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031180",
+      "name": "Rs48-3D-GamesCloud",
+      "price": 48,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Youth & Gaming"
+      ],
+      "subcategories": [
+        "Gaming Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "3 Days",
+        "days": 3,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 0.01,
+        "extraGb": 0,
+        "highSpeedLabel": "10 MB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioGames"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "3 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "10 MB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "10 MB"
+        }
+      ],
+      "description": "Benefits: 1.Unlimited Data (10MB 4G/5G Data, thereafter unlimited at 64Kbps) 2. Subscription to JioGamesCloud 3. Validity - 3 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1017901",
+      "name": "MRP 49",
+      "price": 49,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "1 Day",
+        "days": 1,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 25,
+        "extraGb": 0,
+        "highSpeedLabel": "25 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "1 Day"
+        },
+        {
+          "label": "Total Data",
+          "value": "25 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "25 GB"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data (25GB High Speed Data, thereafter unlimited at 64Kbps). Validity: 1 day",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019111",
+      "name": "51-1Month 5G Upgrade",
+      "price": 51,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "True Unlimited Upgrade"
+      ],
+      "subcategories": [
+        "True Unlimited Upgrade"
+      ],
+      "validity": {
+        "kind": "active-plan",
+        "label": "Active Plan",
+        "days": null,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 3,
+        "extraGb": 0,
+        "highSpeedLabel": "3GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": true,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "blocking",
+          "text": "Applicable for 1.5GB/Day plan with validity upto 1 month. Unlimited 5G data applicable when latched on Jio True 5G network subject to device is 5G supported."
+        },
+        {
+          "severity": "limitation",
+          "text": "FUP speed @ 64 Kbps applicable post consumption of 4G high speed data"
+        }
+      ],
+      "compatibility": {
+        "confidence": "explicit",
+        "rule": "Applicable for 1.5GB/Day plan with validity upto 1 month. Unlimited 5G data applicable when latched on Jio True 5G network subject to device is 5G supported."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "Active Plan"
+        },
+        {
+          "label": "4g Data*",
+          "value": "3GB"
+        },
+        {
+          "label": "5g Data",
+          "value": "Unlimited"
+        }
+      ],
+      "description": "Benefits: 3GB High Speed data and Unlimited 5G Data. Validity: Base Plans validity",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019974",
+      "name": "MRP 69",
+      "price": 69,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "7 Days",
+        "days": 7,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 6,
+        "extraGb": 0,
+        "highSpeedLabel": "6 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "7 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "6 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "6 GB"
+        }
+      ],
+      "description": "Benefits: Unlimited Data (6GB 4G/5G Data) thereafter unlimited at 64Kbps. Validity: 7 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031051",
+      "name": "Rs77_3GB_SonyLIV",
+      "price": 77,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Popular Plans",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "5 Days",
+        "days": 5,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 3,
+        "extraGb": 0,
+        "highSpeedLabel": "3 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioTV",
+        "Sony LIV"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "30 Days subscription to Sony LIV via JioTV mobile App ."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "5 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "3 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "3 GB"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data ( 3GB 4G/5G data thereafter unlimited at 64Kbps). 2. Subscription to Sony LIV for 30 Days 3. Data pack validity - 5 days Note - To access SonyLIV premium content, click https://tv.media.jio.com/extras/dl.html?jioplay://tab/24",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031989",
+      "name": "Rs79_30D_3GB_JHS",
+      "price": 79,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Entertainment Plans",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "JioHotstar Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 3,
+        "extraGb": 0,
+        "highSpeedLabel": "3 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioHotstar"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "3 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "3 GB"
+        }
+      ],
+      "description": "Benefits: 1) 3 GB 4G/5G Data thereafter unlimited at 64 kbps 2) JioHotstar 30 days subscription 3) Validity - 30 days Note - To Activate Jio Hotstar Subscription: 1) Download the Jio Hotstar app. 2) LOG IN using OTP from your eligible Jio number. For more details click http://tiny.jio.com/r457tjI T&C Apply.",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031181",
+      "name": "Rs98-7D-GamesCloud",
+      "price": 98,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Youth & Gaming"
+      ],
+      "subcategories": [
+        "Gaming Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "7 Days",
+        "days": 7,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 0.01,
+        "extraGb": 0,
+        "highSpeedLabel": "10 MB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioGames"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "7 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "10 MB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "10 MB"
+        }
+      ],
+      "description": "Benefits: 1.Unlimited Data (10MB 4G/5G Data, thereafter unlimited at 64Kbps) 2. Subscription to JioGamesCloud 3. Validity - 7 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031990",
+      "name": "Rs100_30D_6GB_JHS",
+      "price": 100,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Entertainment Plans",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "JioHotstar Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 6,
+        "extraGb": 0,
+        "highSpeedLabel": "6 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioHotstar"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "6 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "6 GB"
+        }
+      ],
+      "description": "Benefits: 1) 6 GB 4G/5G Data thereafter unlimited at 64 kbps 2) JioHotstar 30 days subscription 3) Validity - 30 days. Note - To Activate JioHotstar Subscription: 1) Download the JioHotstarapp. 2) LOG IN using OTP from your eligible Jio number. For more details click http://tiny.jio.com/r457tjI T&C Apply.",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019112",
+      "name": "101-2Month 5G Upgrade",
+      "price": 101,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "True Unlimited Upgrade"
+      ],
+      "subcategories": [
+        "True Unlimited Upgrade"
+      ],
+      "validity": {
+        "kind": "active-plan",
+        "label": "Active Plan",
+        "days": null,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 6,
+        "extraGb": 0,
+        "highSpeedLabel": "6GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": true,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "blocking",
+          "text": "Applicable for all 1GB/Day Plans. Applicable for all 1.5 GB/Day plan with validity > 1 month & Unlimited 5G data applicable when latched on Jio True 5G network subject to device is 5G supported."
+        },
+        {
+          "severity": "limitation",
+          "text": "FUP speed @ 64 Kbps applicable post consumption of 4G high speed data"
+        }
+      ],
+      "compatibility": {
+        "confidence": "explicit",
+        "rule": "Applicable for all 1GB/Day Plans. Applicable for all 1.5 GB/Day plan with validity > 1 month & Unlimited 5G data applicable when latched on Jio True 5G network subject to device is 5G supported."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "Active Plan"
+        },
+        {
+          "label": "4g Data*",
+          "value": "6GB"
+        },
+        {
+          "label": "5g Data",
+          "value": "Unlimited"
+        }
+      ],
+      "description": "Benefits: 6GB High Speed data and Unlimited 5G Data. Validity: Base Plans validity",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031341",
+      "name": "Rs103_5GB_MultiChoice",
+      "price": 103,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 5,
+        "extraGb": 0,
+        "highSpeedLabel": "5 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "Discovery+",
+        "FanCode",
+        "Hoichoi",
+        "JioHotstar",
+        "JioTV",
+        "Lionsgate Play",
+        "Sony LIV",
+        "Sun NXT",
+        "ZEE5"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Enjoy your selected OTT apps option for the next 28 days, from the date of redemption. Redeem within 28 days of recharge."
+        },
+        {
+          "severity": "limitation",
+          "text": "Subscription to Sony LIV, ZEE5, Liongate Play, Discovery+, Sun NXT, Kanchha Lannka, FanCode and Hoichoi via JioTV app."
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "5 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "5 GB"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data -5 GB / 28 days 2. Select any pne Premium OTT apps bundle as per your choice on MyJio from : 1. Hindi Entertainment :JioHotstar, SonyLIV, Zee5. 2. International Entertainment :JioHotstar, FANCODE, LionsGate, Discovery+. 3. Regional Entertainment: JioHotstar, SunNXT, Kancha Lanka, HoiChoi. Note : OTT bundle is valid for 28 days from the date of redemption.",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1032099",
+      "name": "Rs111_5GB_MultiChoice",
+      "price": 111,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Popular Plans",
+        "Youth & Gaming",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "Gaming Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 5,
+        "extraGb": 0,
+        "highSpeedLabel": "5 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "FanCode",
+        "JioGames",
+        "JioTV",
+        "Snapchat+"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Enjoy your selected benefit option from the date of redemption. Redeem within 28 days of recharge"
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Subscription to JioGames via JioGames App and activate Snapchat+ via MyJio App. Access Fancode content via JioTV mobile app."
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "5 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "5 GB"
+        }
+      ],
+      "description": "Benefits: 1. Data -5 GB / 28 days 2. Select any one Premium OTT apps bundle as per your choice on MyJio from : 1.Gaming Pack: JioGame Mobile(Download JioGames app to play). Validity-56 Days 2.Youth Pack: JioGame Mobile(Download JioGames app to play), Snapchat+, Fancode(Via JioTV). Validity - 28 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019975",
+      "name": "MRP 139",
+      "price": 139,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "7 Days",
+        "days": 7,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 12,
+        "extraGb": 0,
+        "highSpeedLabel": "12 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "7 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "12 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "12 GB"
+        }
+      ],
+      "description": "Benefits: Unlimited Data (12GB 4G/5G Data thereafter unlimited at 64Kbps). Validity: 7 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031991",
+      "name": "Rs149_10GB_JHS",
+      "price": 149,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Popular Plans",
+        "Entertainment Plans",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "JioHotstar Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 10,
+        "extraGb": 0,
+        "highSpeedLabel": "10 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioHotstar"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "10 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "10 GB"
+        }
+      ],
+      "description": "Benefits: 1) 10 GB 4G/5G Data thereafter unlimited at 64 kbps 2) JioHotstar 90 Days subscription 3) Validity - 30 days Note - To Activate Jio Hotstar Subscription: 1) Download the Jio Hotstar app. 2) LOG IN using OTP from your eligible Jio number. For more details click http://tiny.jio.com/r457tjI T&C Apply.",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019113",
+      "name": "151-3Month 5G Upgrade",
+      "price": 151,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "True Unlimited Upgrade"
+      ],
+      "subcategories": [
+        "True Unlimited Upgrade"
+      ],
+      "validity": {
+        "kind": "active-plan",
+        "label": "Active Plan",
+        "days": null,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 9,
+        "extraGb": 0,
+        "highSpeedLabel": " 9GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": true,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "blocking",
+          "text": "Applicable for 1.5GB/Day plan with validity > 2 months & Unlimited 5G data applicable when latched on Jio True 5G network subject to device is 5G supported."
+        },
+        {
+          "severity": "limitation",
+          "text": "FUP speed @ 64 Kbps applicable post consumption of 4G high speed data"
+        }
+      ],
+      "compatibility": {
+        "confidence": "explicit",
+        "rule": "Applicable for 1.5GB/Day plan with validity > 2 months & Unlimited 5G data applicable when latched on Jio True 5G network subject to device is 5G supported."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "Active Plan"
+        },
+        {
+          "label": "4g Data*",
+          "value": " 9GB"
+        },
+        {
+          "label": "5g Data",
+          "value": "Unlimited"
+        }
+      ],
+      "description": "Benefits: 9GB High Speed data and Unlimited 5G Data. Validity: Base Plans validity",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019047",
+      "name": "MRP 175",
+      "price": 175,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Entertainment Plans",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Multi OTT Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 10,
+        "extraGb": 0,
+        "highSpeedLabel": "10 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "Chaupal",
+        "Discovery+",
+        "Hoichoi",
+        "JioTV",
+        "Kanccha Lannka",
+        "Lionsgate Play",
+        "Planet Marathi",
+        "Sony LIV",
+        "Sun NXT",
+        "ZEE5"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "Subscription to Sony LIV, ZEE5, Liongate Play, Discovery+, Sun NXT, Kanccha Lannka, Planet Marathi, Chaupal and Hoichoi via JioTV Mobile App."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "10 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "10 GB"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data (10GB High Speed Data, thereafter unlimited at 64Kbps). 2. Subscription to 12 Premium OTT apps Validity: 28 days Note - 1. To know how to watch premium content, click https://tiny.jio.com/JioTVPremiumPlan 2. Your plan needs to be in active state to start subscription",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019018",
+      "name": "Rs 189_28D_2GB",
+      "price": 189,
+      "kind": "standalone",
+      "usageModel": "bulk",
+      "categories": [
+        "Value"
+      ],
+      "subcategories": [
+        "Affordable Packs"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 2,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "300",
+      "true5g": false,
+      "subscriptions": [
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "2 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "300"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 2GB, 300 SMS & Subscription to Jio Apps. Validity - 28 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031992",
+      "name": "Rs195_15GB_JHS",
+      "price": 195,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Entertainment Plans",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "JioHotstar Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 15,
+        "extraGb": 0,
+        "highSpeedLabel": "15 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioHotstar"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "15 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "15 GB"
+        }
+      ],
+      "description": "Benefits: 1) 15 GB 4G/5G Data thereafter unlimited at 64 kbps 2) JioHotstar 90 days subscription 3) Validity - 30 days. Note - To Activate JioHotstar Subscription: 1) Download the JioHotstarapp. 2) LOG IN using OTP from your eligible Jio number. For more details click http://tiny.jio.com/r457tjI T&C Apply.",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019241",
+      "name": "Rs 198_14D_2GB/D",
+      "price": 198,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "14 Days",
+        "days": 14,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 28,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "14 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "28 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 28GB(2GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 14 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019008",
+      "name": "Rs 199_18D_1.5GB/D",
+      "price": 199,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Value"
+      ],
+      "subcategories": [
+        "Affordable Packs"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "18 Days",
+        "days": 18,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 27,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "18 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "27 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited data - 27GB(1.5GB/Day 4G/5G Data), Unlimited Voice, 100 SMS/Day & Subscription to Jio Apps. Validity - 18 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1032484",
+      "name": "Rs200_30GB_OTT_28D",
+      "price": 200,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Popular Plans",
+        "Entertainment Plans",
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "Multi OTT Plans",
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 30,
+        "extraGb": 0,
+        "highSpeedLabel": "30 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": true,
+      "subscriptions": [
+        "Chaupal",
+        "Discovery+",
+        "FanCode",
+        "Hoichoi",
+        "JioHotstar",
+        "JioTV",
+        "Kanccha Lannka",
+        "Lionsgate Play",
+        "Planet Marathi",
+        "Prime Video Mobile",
+        "Sony LIV",
+        "Sun NXT",
+        "Tarang Plus",
+        "Times Play",
+        "YouTube Premium",
+        "ZEE5"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "YouTube Premium, Amazon Prime Video Mobile Edition - claim benefits via MyJio."
+        },
+        {
+          "severity": "limitation",
+          "text": "Access SonyLIV, Zee5, SunNXT, Liongate Play, Discovery+, Kanccha Lannka, Planet Marathi, Chaupal, FanCode,Tarang Plus, Times Play and Hoichoi via JioTV Mobile App."
+        },
+        {
+          "severity": "limitation",
+          "text": "Access to 1000+ live TV channels from JioStar (sports excluded), Sony Entertainment Network, Sun TV Network, Warner Bros. Discovery, ETV and more on your mobile via JioTV mobile app."
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Login on JioHotstar App with the same Jio Number for subscription."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers is valid until the expiry of current base plan."
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "30 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "30 GB"
+        }
+      ],
+      "description": "Benefits: 1) Unlimited 5G data with active base plan validity, 2) 30GB 4G/5G data thereafter unlimited at 64Kbps. 3) 15 Premium OTTs and Jio apps: YouTube Premium, Amazon PVME, JioHotstar Mobile + Hollywood, & OTTs Via JioTV: SonyLiv, Zee5, LionsGateplay, Discovery+, Sun NXT, FANCODE, Kancha Lakha, Planet Marathi, Chaupal, Hoichoi, Tarang Plus, Times Play. 4) Premium live TV channels on mobile: JioStar, Sony Entertainment, SUN TV Network, Warner Bros. Discovery, ETV Channels and more 5) Validity - 28 Days T&C Apply",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019041",
+      "name": "MRP 219",
+      "price": 219,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 30,
+        "extraGb": 0,
+        "highSpeedLabel": "30 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "30 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "30 GB"
+        }
+      ],
+      "description": "Benefits: Unlimited Data (30GB High Speed Data, thereafter unlimited at 64Kbps). Validity: 30Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1018968",
+      "name": "Rs 239_22D_1.5GB/D",
+      "price": 239,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans"
+      ],
+      "subcategories": [
+        "1.5 GB/day Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "22 Days",
+        "days": 22,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 33,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "22 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "33 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 33GB(1.5GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 22 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019042",
+      "name": "MRP 289",
+      "price": 289,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 40,
+        "extraGb": 0,
+        "highSpeedLabel": "40 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "40 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "40 GB"
+        }
+      ],
+      "description": "Benefits: Unlimited Data (40GB High Speed Data, thereafter unlimited at 64Kbps). Validity: 30Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1030630",
+      "name": "Rs298-28D-GamesCloud",
+      "price": 298,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Youth & Gaming"
+      ],
+      "subcategories": [
+        "Gaming Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 3,
+        "extraGb": 0,
+        "highSpeedLabel": "3 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [
+        "JioGames"
+      ],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "3 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "3 GB"
+        }
+      ],
+      "description": "Benefits: 1.Unlimited Data (3GB 4G/5G Data, thereafter unlimited at 64Kbps) 2. Subscription to JioGamesCloud 3. Validity - 28 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1018966",
+      "name": "Rs 299_28D_1.5GB/D",
+      "price": 299,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans"
+      ],
+      "subcategories": [
+        "1.5 GB/day Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 42,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "42 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 42GB(1.5GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 28 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019025",
+      "name": "Rs 319_Calendar Month _1.5GB/D",
+      "price": 319,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans"
+      ],
+      "subcategories": [
+        "1.5 GB/day Plans"
+      ],
+      "validity": {
+        "kind": "calendar",
+        "label": "Calendar Month",
+        "days": null,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": null,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "Calendar Month"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 1.5GB/Day, 100 SMS/Day & Subscription to Jio Apps. Validity - 1 Month",
+      "regulatoryFacts": [
+        "Regulatory voucher document confirms ₹319, calendar-month validity, 1.5 GB/day, unlimited domestic voice, and 100 SMS/day.",
+        "Regulatory tariff availability is at least 180 days from enrolment; benefits require a ₹319 recharge each calendar month."
+      ],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": true,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019114",
+      "name": "Rs 329-28D-1.5GB/D",
+      "price": 329,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "1.5 GB/day Plans",
+        "JioSaavn Pro Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 42,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioSaavn Pro",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "42 GB"
+        },
+        {
+          "label": "Data At High Speed",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: 1. UNLIMITED DATA - 42 GB (1.5GB/Day) 2. UNLIMITED Voice Calls 3. 100 SMS/Day 4. Subscription to JioApps and JioSaavn Pro Validity - 28 days Note - To activate JioSaavn Pro subscription, download app & login with your Jio number. https://jiosaa.vn/89b570ac",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031759",
+      "name": "Rs 339-1m-1.5GB/D",
+      "price": 339,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Value"
+      ],
+      "subcategories": [
+        "Affordable Packs"
+      ],
+      "validity": {
+        "kind": "calendar",
+        "label": "Calendar Month",
+        "days": null,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": null,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ? 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "Calendar Month"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        },
+        {
+          "label": "Talktime",
+          "value": "Rs 14.95"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data - 1.5GB/Day 2. Unlimited Voice Calls 3. 100 SMS/Day 4. Complimentary subscription to Jio Apps 5. Rs 14.95 Monetary TalkTime. Validity - 1 Month",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1018982",
+      "name": "Rs 349_28D_2GB/D",
+      "price": 349,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 56,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "56 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 56GB(2GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 28 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019050",
+      "name": "Rs 355-30D-25GB",
+      "price": 355,
+      "kind": "standalone",
+      "usageModel": "bulk",
+      "categories": [
+        "Popular Plans"
+      ],
+      "subcategories": [
+        "Jio Freedom Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 25,
+        "extraGb": 0,
+        "highSpeedLabel": "25 GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "25 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "25 GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data - 25GB 2. Unlimited Voice Calls 3. 100 SMS/Day 4. Complimentary subscription to Jio Apps Validity - 30 Days",
+      "regulatoryFacts": [
+        "Regulatory voucher document confirms ₹355, 30-day validity, 25 GB bulk data, unlimited domestic voice, and 100 SMS/day.",
+        "Regulatory document states this voucher is available only to Jio Prime subscribers."
+      ],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": true,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019043",
+      "name": "MRP 359",
+      "price": 359,
+      "kind": "addon",
+      "usageModel": "bulk",
+      "categories": [
+        "Data Packs"
+      ],
+      "subcategories": [
+        "Data Add-On Packs with Validity(No Voice and SMS)"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 50,
+        "extraGb": 0,
+        "highSpeedLabel": "50 GB",
+        "conflict": null
+      },
+      "voice": null,
+      "sms": null,
+      "true5g": false,
+      "subscriptions": [],
+      "catches": [
+        {
+          "severity": "cost-changing",
+          "text": "Requires an active standalone prepaid plan under Jio's general STV eligibility rule."
+        },
+        {
+          "severity": "limitation",
+          "text": "This pack contain only Data Benefits."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        }
+      ],
+      "compatibility": {
+        "confidence": "general-rule",
+        "rule": "Active standalone prepaid plan required; Jio states STVs are available with all plans unless specified otherwise."
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "50 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "50 GB"
+        }
+      ],
+      "description": "Benefits: Unlimited Data (50GB High Speed Data, thereafter unlimited at 64Kbps). Validity: 30Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019117",
+      "name": "Rs365_30D_25GB_7.47TT",
+      "price": 365,
+      "kind": "standalone",
+      "usageModel": "bulk",
+      "categories": [
+        "Value"
+      ],
+      "subcategories": [
+        "Affordable Packs"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "30 Days",
+        "days": 30,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": 25,
+        "extraGb": 0,
+        "highSpeedLabel": "25 GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "30 Days"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "25 GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        },
+        {
+          "label": "Talktime",
+          "value": "₹ 7.47"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data - 25GB (4G/5G Data) 2. Unlimited Voice Calls 3. 100 SMS/Day 4. Complimentary subscription to Jio Apps 5. Rs 7.47 Monetary TalkTime. Validity - 30 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1032068",
+      "name": "Rs 399_28D_2.5GB/D_3OTT",
+      "price": 399,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Youth & Gaming"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2.5 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Gaming Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2.5,
+        "totalGb": 70,
+        "extraGb": 0,
+        "highSpeedLabel": "2.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "FanCode",
+        "Google Gemini",
+        "JioAICloud",
+        "JioGames",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Subscription to JioGames Mobile, JioHotstar Mobile+ Hollywood and Fancode (via JioTV)."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Login on JioHotstar / JioGames / JioAIcloud App with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "70 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: 1) Unlimited 5G data, 70GB (2.5GB/Day 4G Data) 2) Unlimited Voice 3) 100 SMS/Day 4) Subscription to JioGames Mobile, FanCode (Access via JioTV app) and JioHotstar Mobile+ Hollywood. Access to JioHotstar through coupon code provided in MyJio>Coupon>My winning. Login on JioHotstar App/ JioGames App with the same Jio Number. 5) Subscription to Jio Apps. 6) Validity - 28 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019972",
+      "name": "Rs445-28D-56GB+11OTT",
+      "price": 445,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Multi OTT Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 56,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/day",
+      "true5g": true,
+      "subscriptions": [
+        "Chaupal",
+        "Discovery+",
+        "FanCode",
+        "Google Gemini",
+        "Hoichoi",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV",
+        "Kanccha Lannka",
+        "Lionsgate Play",
+        "Planet Marathi",
+        "Sony LIV",
+        "Sun NXT",
+        "ZEE5"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Subscription to Sony LIV, ZEE5, Liongate Play, Discovery+, Sun NXT, Kanccha Lannka, Planet Marathi, Chaupal,FanCode and Hoichoi via JioTV app."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "56 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/day"
+        }
+      ],
+      "description": "Benefits: 1) Unlimited 5G Data, 56GB (2GB/Day 4G Data). 2) Unlimited Voice Calls. 3) 100 SMS/Day. 4) Complimentary subscription to Jio Apps. 5) Subscription to 11 Premium OTT apps. Validity - 28 days. Note - 1) To know how to watch premium content, click https://tiny.jio.com/JioTVPremiumPlan 2) Your plan needs to be in active state to start subscription",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019968",
+      "name": "Rs 448_84D_UL Voice",
+      "price": 448,
+      "kind": "standalone",
+      "usageModel": "voice-only",
+      "categories": [
+        "Value"
+      ],
+      "subcategories": [
+        "Voice only plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": null,
+        "extraGb": 0,
+        "highSpeedLabel": null,
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "1000",
+      "true5g": false,
+      "subscriptions": [
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 days"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "1000"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, 1000 SMS & Subscription to Jio Apps. Validity - 84 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019004",
+      "name": "Rs 449_28D_3GB/D",
+      "price": 449,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "3 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 3,
+        "totalGb": 84,
+        "extraGb": 0,
+        "highSpeedLabel": "3 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "84 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "3 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 84GB(3GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 28 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1031292",
+      "name": "Rs 450_36D_2GB/D",
+      "price": 450,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "36 Days",
+        "days": 36,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 72,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "blocking",
+          "text": "Jio Family Matching Numbers need to perform a Rs 450 to move out of the family structure."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of Rs 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "36 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "72 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited 5G data, 72GB(2GB/Day 4G Data), Unlimited Voice, 100 SMS/Day & Subscription to Jio Apps. Validity - 36 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1032163",
+      "name": "Rs 459_28D_2GB/D+5GB",
+      "price": 459,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Youth & Gaming"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Gaming Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 Days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 61,
+        "extraGb": 5,
+        "highSpeedLabel": "2 GB/Day + 5GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "FanCode",
+        "Google Gemini",
+        "JioAICloud",
+        "JioGames",
+        "JioHotstar",
+        "JioTV",
+        "Snapchat+"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Activate Snapchat+ via MyJio. Access Fancode content via JioTV"
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Login on JioHotstar / JioGames/ JioAIcloud App with the same Jio Number"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini and JioHotstar Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "61 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day + 5GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: 1) Unlimited 5G & 2GB/Day + 5GB 4G Data 2) Unlimited Voice 3) 100 SMS/Day 4) Subscription to JioGames Mobile (Download JioGames app to play), Fancode (via JioTV) and Snapchat+ (via MyJio) 5) Validity - 28 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1030383",
+      "name": "Rs 495-28D-1.5GB/D",
+      "price": 495,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Youth & Gaming"
+      ],
+      "subcategories": [
+        "Gaming Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 47,
+        "extraGb": 5,
+        "highSpeedLabel": "1.5 GB/day +5GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/day",
+      "true5g": false,
+      "subscriptions": [
+        "FanCode",
+        "Google Gemini",
+        "JioAICloud",
+        "JioGames",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "47 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/day +5GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/day"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data - 47GB (1.5 GB/Day + 5GB) 4G/5G Data 2. Unlimited Voice 3. 100 SMS/Day 4. Subscription to Jio Apps 5. Subscription to JioGamesCloud 6.Subscription to Fancode 7. Validity - 28 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1032084",
+      "name": "Rs 500_28D_2GB/D_14OTTs",
+      "price": 500,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Multi OTT Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 56,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/day",
+      "true5g": true,
+      "subscriptions": [
+        "Chaupal",
+        "Discovery+",
+        "FanCode",
+        "Google Gemini",
+        "Hoichoi",
+        "JioAICloud",
+        "JioGames",
+        "JioHotstar",
+        "JioTV",
+        "Kanchha Lannka",
+        "Lionsgate Play",
+        "Planet Marathi",
+        "Prime Video Mobile",
+        "Sony LIV",
+        "Sun NXT",
+        "YouTube Premium",
+        "ZEE5"
+      ],
+      "catches": [
+        {
+          "severity": "benefit-risk",
+          "text": "Subscription to YouTube Premium, Amazon Prime Video Mobile Edition - activate via MyJio."
+        },
+        {
+          "severity": "limitation",
+          "text": "Access SonyLIV, Zee5, SunNXT, Liongate Play, Discovery+, Kanchha Lannka, Planet Marathi, Chaupal, FanCode and Hoichoi via JioTV Mobile App."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "benefit-risk",
+          "text": "Login on JioHotstar / JioAIcloud Apps with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "56 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/day"
+        }
+      ],
+      "description": "Benefits: 1) Unlimited 5G data & 2GB/Day 4G Data 2)Unlimited Voice 3)100 SMS/Day 4) Validity - 28 Days 5) Subscription to 14 premium OTT apps and Jio apps YouTube Premium, Prime Video Mobile Edition - activate via Myjio Access SonyLIV, Zee5, SunNXT, Liongate Play, Discovery+ , Kanchha Lannka, Planet Marathi, Chaupal, FanCode and Hoichoi via JioTV app Access JioGames Mobile via JioGames app Subscription to JioGames Mobile, JioHotstar Mobile+Hollywood. Access to JioHotstar through coupon code provided in MyJio>Coupon>My winning. Login on JioHotstar App/ JioGames App with the same Jio Number.",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1030385",
+      "name": "Rs 545-28D-2GB/D_5GB",
+      "price": 545,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Youth & Gaming"
+      ],
+      "subcategories": [
+        "Gaming Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "28 days",
+        "days": 28,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 61,
+        "extraGb": 5,
+        "highSpeedLabel": "2 GB/day + 5GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/day",
+      "true5g": true,
+      "subscriptions": [
+        "FanCode",
+        "Google Gemini",
+        "JioAICloud",
+        "JioGames",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Subscription to FanCode via JioTV Mobile App."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "28 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "61 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/day + 5GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/day"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited 5G data, 61GB (2GB/Day 4G data + 5GB 4G data) 2. Unlimited Voice 3. 100 SMS/Day 4. Subscription to Jio Apps 5. Subscription to JioGamesCloud 6.Subscription to Fancode 7. Validity - 28 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019001",
+      "name": "Rs 579_56D_1.5GB/D",
+      "price": 579,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans"
+      ],
+      "subcategories": [
+        "1.5 GB/day Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "56 Days",
+        "days": 56,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 84,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "56 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "84 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 84GB(1.5GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 56 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019002",
+      "name": "Rs 629_56D_2GB/D",
+      "price": 629,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "56 Days",
+        "days": 56,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 112,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "56 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "112 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 112GB(2GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 56 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019036",
+      "name": "Rs 666_70D_1.5GB/D",
+      "price": 666,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans"
+      ],
+      "subcategories": [
+        "1.5 GB/day Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "70 Days",
+        "days": 70,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 105,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "70 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "105 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 105GB(1.5GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 70 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019030",
+      "name": "Rs 719_70D_2GB/D",
+      "price": 719,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "70 Days",
+        "days": 70,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 140,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "70 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "140 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 140GB(2GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 70 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019031",
+      "name": "Rs 749_72D_2GB/D",
+      "price": 749,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "72 Days",
+        "days": 72,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 164,
+        "extraGb": 20,
+        "highSpeedLabel": "2 GB/Day +20 GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "72 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "164 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day +20 GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 164GB(2GB/Day+20GB), 100 SMS/Day & Subscription to Jio Apps. Validity - 72 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019016",
+      "name": "Rs 799_84D_1.5GB/D",
+      "price": 799,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Value"
+      ],
+      "subcategories": [
+        "Affordable Packs"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 126,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "126 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "1.5 GB/day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 126GB(1.5GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 84 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019027",
+      "name": "Rs 859_84D_2GB/D",
+      "price": 859,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 168,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "168 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 168GB(2GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 84 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019017",
+      "name": "Rs 889_84D_1.5GB/D",
+      "price": 889,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "1.5 GB/day Plans",
+        "JioSaavn Pro Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 1.5,
+        "totalGb": 126,
+        "extraGb": 0,
+        "highSpeedLabel": "1.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": false,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioSaavn Pro",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @64 Kbps"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on 1.5GB/day plan of ₹ 299 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "126 GB"
+        },
+        {
+          "label": "Data At High Speed",
+          "value": "1.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 126GB(1.5GB/Day), 100 SMS/Day & Subscription to Jio Apps and JioSaavn Pro. Validity - 84 Days. Note - To activate JioSaavn Pro subscription, download app & login with your Jio number. https://jiosaa.vn/89b570ac",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019033",
+      "name": "Rs 899_90D_2GB/D",
+      "price": 899,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "90 Days",
+        "days": 90,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 200,
+        "extraGb": 20,
+        "highSpeedLabel": "2 GB/Day + 20 GB",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "90 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "200 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day + 20 GB"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 200GB (2GB/Day+20GB), 100 SMS/Day & Subscription to Jio Apps. Validity - 90 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1020256",
+      "name": "Rs949_84D_2GB/D_JioHotstar",
+      "price": 949,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "JioHotstar Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 168,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "168 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        },
+        {
+          "label": "Jiohotstar",
+          "value": "84 Days"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited 5G Data, 168GB (2GB/Day 4G Data) 2. Unlimited Voice Calls 3. JioHotstarMobile Subscription 4. 100 SMS/Day 5. Complimentary subscription to Jio Apps Validity - 84 days Note - To Activate JioHotstarMobile Subscription: 1. Download the JioHotstarapp 2. LOG IN using OTP from your eligible Jio number For more details click http://tiny.jio.com/r457tjI T&C Apply.",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019090",
+      "name": "Rs 999_98D_2GB/D",
+      "price": 999,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "98 Days",
+        "days": 98,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 196,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "98 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "196 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 196GB(2GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 98 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019040",
+      "name": "Rs 1028-84D-2GB/D",
+      "price": 1028,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 168,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV",
+        "Swiggy",
+        "Swiggy One"
+      ],
+      "catches": [
+        {
+          "severity": "benefit-risk",
+          "text": "Get Rs 50 cashback on recharge of Rs 1028 and can be redeemed on subsequent recharge of Rs 1028"
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "168 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: 1. UNLIMITED DATA - 168GB (2GB/Day) 2. UNLIMITED CALLS 3. 100 SMS/Day 4. Complimentary Jio Apps 5. Swiggy One Lite 3 Month Subscription Validity - 84 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019039",
+      "name": "Rs 1029-3M-168GB",
+      "price": 1029,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Amazon Prime Lite"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 168,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/day",
+      "true5g": true,
+      "subscriptions": [
+        "Amazon Prime Lite",
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV",
+        "Prime Video Mobile"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "168 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/day"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data - 168GB (2GB/Day) 2. Unlimited Voice Calls 3. Amazon Prime Video Mobile Edition- Included. 4. 100 SMS/Day 5. Complimentary subscription to Jio Apps Validity - 84 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019133",
+      "name": "Rs 1049-84D-168GB",
+      "price": 1049,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "ZEE5-SonyLIV Combo"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 168,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV",
+        "Sony LIV",
+        "ZEE5"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Subscription to Sony LIV and ZEE5 via JioTV Mobile App"
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 days"
+        },
+        {
+          "label": "Total Data",
+          "value": "168 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/day"
+        }
+      ],
+      "description": "Benefits: 1. Unlimited Data - 168GB (2GB/Day) 2. Unlimited Voice Calls 3. 100 SMS/Day 4. Complimentary subscription to Jio Apps 5.Subscription to Zee5 & SonyLiv Validity - 84 days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019005",
+      "name": "Rs 1199_84D_3GB/D",
+      "price": 1199,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "3 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 3,
+        "totalGb": 252,
+        "extraGb": 0,
+        "highSpeedLabel": "3 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "252 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "3 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 252GB(3GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 84 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019038",
+      "name": "Rs 1299_84D_2GB/D",
+      "price": 1299,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Netflix Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2,
+        "totalGb": 168,
+        "extraGb": 0,
+        "highSpeedLabel": "2 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV",
+        "Netflix"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "168 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 168GB(2GB/Day), 100 SMS/Day & Subscription to Jio Apps & Netflix (Mobile). Validity - 84 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019967",
+      "name": "Rs 1748_336D_UL Voice",
+      "price": 1748,
+      "kind": "standalone",
+      "usageModel": "voice-only",
+      "categories": [
+        "Value"
+      ],
+      "subcategories": [
+        "Voice only plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "336 days",
+        "days": 336,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": null,
+        "totalGb": null,
+        "extraGb": 0,
+        "highSpeedLabel": null,
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "3600",
+      "true5g": false,
+      "subscriptions": [
+        "JioAICloud",
+        "JioTV"
+      ],
+      "catches": [],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "336 days"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "3600"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, 3600 SMS & Subscription to Jio Apps. Validity - 336 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019035",
+      "name": "Rs 1799_84D_3GB/D",
+      "price": 1799,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans"
+      ],
+      "subcategories": [
+        "3 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Netflix Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "84 Days",
+        "days": 84,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 3,
+        "totalGb": 252,
+        "extraGb": 0,
+        "highSpeedLabel": "3 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV",
+        "Netflix"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "84 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "252 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "3 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 252GB(3GB/Day), 100 SMS/Day & Subscription to Jio Apps & Netflix (Basic). Validity - 84 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019769",
+      "name": "Rs 2025_200D_2.5GB/D",
+      "price": 2025,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "subcategories": [
+        "2.5 GB/day Plans",
+        "True 5G Unlimited Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "200 Days",
+        "days": 200,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2.5,
+        "totalGb": 500,
+        "extraGb": 0,
+        "highSpeedLabel": "2.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "200 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "500 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 500GB(2.5GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 200 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019011",
+      "name": "Rs 3599_1Yr_2.5GB/D",
+      "price": 3599,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Annual Plans"
+      ],
+      "subcategories": [
+        "Top Trending True 5G Unlimited Plans",
+        "2.5 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "Annual Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "365 Days",
+        "days": 365,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2.5,
+        "totalGb": 912.5,
+        "extraGb": 0,
+        "highSpeedLabel": "2.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "365 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "912.5 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 912.5GB(2.5GB/Day), 100 SMS/Day & Subscription to Jio Apps. Validity - 365 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    },
+    {
+      "id": "1019037",
+      "name": "Rs 3999_1Yr_2.5GB/D",
+      "price": 3999,
+      "kind": "standalone",
+      "usageModel": "daily",
+      "categories": [
+        "Popular Plans",
+        "True 5G Unlimited Plans",
+        "Entertainment Plans",
+        "Annual Plans"
+      ],
+      "subcategories": [
+        "2.5 GB/day Plans",
+        "True 5G Unlimited Plans",
+        "FanCode",
+        "Annual Plans"
+      ],
+      "validity": {
+        "kind": "fixed",
+        "label": "365 Days",
+        "days": 365,
+        "hours": null
+      },
+      "data": {
+        "dailyGb": 2.5,
+        "totalGb": 912.5,
+        "extraGb": 0,
+        "highSpeedLabel": "2.5 GB/Day",
+        "conflict": null
+      },
+      "voice": "Unlimited",
+      "sms": "100 SMS/Day",
+      "true5g": true,
+      "subscriptions": [
+        "FanCode",
+        "Google Gemini",
+        "JioAICloud",
+        "JioHotstar",
+        "JioTV"
+      ],
+      "catches": [
+        {
+          "severity": "limitation",
+          "text": "Subscription to FanCode via JioTV Mobile App."
+        },
+        {
+          "severity": "limitation",
+          "text": "Post which unlimited @ 64 Kbps"
+        },
+        {
+          "severity": "blocking",
+          "text": "Unlimited 5G data for eligible subscribers"
+        },
+        {
+          "severity": "cost-changing",
+          "text": "JioHotstar subscription: Customers on Jio monthly plan need to recharge their plan within 48 hours of plan expiry to get their 2nd and 3rd month JioHotstar benefit. User need to login on JioHotstar /JioAIcloud with the same Jio Number."
+        },
+        {
+          "severity": "cost-changing",
+          "text": "To continue using Google Gemini Offer benefits user must continuously be active on an unlimited 5G plan of ₹ 349 and above, throughout the offer period"
+        }
+      ],
+      "compatibility": {
+        "confidence": null,
+        "rule": null
+      },
+      "details": [
+        {
+          "label": "Pack Validity",
+          "value": "365 Days"
+        },
+        {
+          "label": "Total Data",
+          "value": "912.5 GB"
+        },
+        {
+          "label": "Data At High Speed*",
+          "value": "2.5 GB/Day"
+        },
+        {
+          "label": "Voice",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Sms",
+          "value": "100 SMS/Day"
+        }
+      ],
+      "description": "Benefits: Unlimited Voice, Unlimited data - 912.5GB(2.5GB/Day), 100 SMS/Day & Subscription to Jio Apps & FanCode. Validity - 365 Days",
+      "regulatoryFacts": [],
+      "provenance": {
+        "catalog": true,
+        "regulatoryDocument": false,
+        "inferred": true
+      }
+    }
+  ]
+}
