@@ -1,0 +1,1451 @@
+{
+    "prepaidMobilePlans": "Refuel your digital life",
+    "moreInfoPlanLength": 10,
+    "topSellingPostpaid": "Top-selling postpaid plans",
+    "popularPlans": "Popular Plans",
+    "allPlans": "All Plans",
+    "offers": "Offers",
+    "filterApplied": "{{n}} filter{{s}} applied",
+    "showingResults_other": "Showing {{count}} results",
+    "showingResults_one": "Showing {{count}} result",
+    "duration": "Duration",
+    "data": "Data",
+    "buy": "Buy",
+    "viewMore": "View details",
+    "viewAll": "View all {{type}} plans",
+    "viewLess": "View less",
+    "moreInformation": "More information",
+    "moreInformationJioPhone": "More information on JioPhone recharge plans",
+    "planPacks": "Plan packs",
+    "tncText": "T&C",
+    "details": "Details",
+    "subscriptions": "Subscriptions",
+    "showPlans": "Show plans",
+    "clearFilter": "Clear filter",
+    "filter": "Filter",
+    "buyNow": "Recharge",
+    "planTypes": "Plan types",
+    "packValidity": "Pack validity",
+    "sms": "SMS",
+    "speed": "Speed",
+    "totalData": "Total data (GB)",
+    "voice": "Voice",
+    "highSpeedData": "Data at high speed",
+    "planPopupNote": "Post which unlimited @ 64 Kbps",
+    "InternationalMobilePlansTitle": "International mobile plans",
+    "InternationalMobilePlansSubTitle": "Simply Recharge Before Travelling and use as soon as you reach your destination",
+    "IsdTxt": "ISD",
+    "increaseLimitTxt": "Set your postpaid connection’s credit limit to your desired amount.",
+    "planTxt": "From ₹575",
+    "isdPlanTxt": "ISD mobile",
+    "selectAmountTxt": "Select a country to find the best plan and area code rates",
+    "selectCountryTxt": "Change country",
+    "selectCountries": "Select Country",
+    "pleaseSelectCountries": "Please select country(s) you are visiting to view plans.",
+    "viewOtherCountries": "Select countries",
+    "moreInfoTxt": "More information",
+    "termAndConditionTxt": "T&C",
+    "irTxt": "International Roaming",
+    "inflightTxt": "In-flight packs",
+    "noteTxt": "Notes",
+    "isdPlanTxt2": " plans",
+    "payRateText": "Pay as you go rates",
+    "planNameTxt": "Plan",
+    "countryTxt": "Country",
+    "priceTxt": "Price",
+    "buyTxt": "Buy",
+    "viewMoreTxt": "View more",
+    "durationTxt": "Duration",
+    "dateTxt": "Data",
+    "searchAreaCodeTxt": "Search area code",
+    "jioMartBannerText": "Our 20% Jiomart Maha Cashback",
+    "exploreNow": "Explore plans",
+    "chooseFromText": "Do a prepaid plans comparison and choose a prepaid mobile plan that perfectly matches your unique digital aspirations.",
+    "greatText": "Entertainment on demand!",
+    "onPlansText": "FREE subscriptions to top OTT apps on selected plans.",
+    "entertainmentAppsLabel": "Entertainment apps included with plan",
+    "dataText": "Choose a data pack as per your needs",
+    "dataSubText": "",
+    "dailyPlans": "See all daily data plans",
+    "dailyPlansDisplay": "false",
+    "internetText": "Discover more with Jio",
+    "internetTextPostpaid": "Discover more possibilities",
+    "internetTextFiberPrepaid": "Know why India is obsessed with JioFiber",
+    "internetTextFiberPostpaid": "Discover more with Jio",
+    "jioLinkHeader": "JioLink connectivity anywhere",
+    "getLink": "Get JioLink",
+    "superFastText": "Superfast JioFiber try it 30 days for free",
+    "availabilityText": "Check availability",
+    "postpaidMobilePlansTitle": "Digital life full of delights",
+    "postpaidMobilePlansSubTitle": "",
+    "validityLabel": "Validity",
+    "validityServiceEnabled": false,
+    "dataLabel": "Data",
+    "postpaidBannerText": "India’s premium postpaid experience",
+    "viewAllText": "View all plans",
+    "morePrivilegeText": "It gets even more exciting with ZERO Security Deposit for:",
+    "existingPostpaidText": "Already a Jio Postpaid user?",
+    "popularPlansText": "Popular Plans",
+    "noteText": "Note :",
+    "irNotes4": "Calling US toll-free numbers starting with 1800, 1833, 1844, 1855, 1866, 1877 & 1888, while on International roaming in US will be charged at local rate of Rs.2/min. The international roaming customers calling these numbers from any other country apart from US will be charged at applicable Rest of World (ROW) PayGo Rates for the said country.",
+    "isdNotesPrepaid1": "In order to make an INMARSAT/SATELLITE call, a talk-time balance of more than Rs.600 is required, in case there is no sufficient balance, click ",
+    "isdNotesPrepaid2": " to recharge your account with suitable “Top Up voucher”",
+    "isdNotesPrepaidLink": " https://www.jio.com/dl/topup ",
+    "isdNotesPrepaidLinkUrl": "https://www.jio.com/dl/topup",
+    "isdNotesPrepaidLinkAriaLabel": "Recharge your Jio account with Top Up voucher on a new tab",
+    "irTNCText": "IR Plans T&C",
+    "fiber": {
+        "prepaid": {
+            "bannerText": "Free 30-day trial offer",
+            "bannerFooter": "Check availability",
+            "heading": "Already a JioFiber user?",
+            "subText": "Recharge your JioFiber connection with a prepaid broadband plan as per duration.",
+            "selectedPlans": "On selected plans, use your Jio Set-top Box's login details to watch FREE OTT videos on any device.",
+            "helpDecide": "Need help deciding?",
+            "weCanHelp": "Here’s a ‘Plan Finder’ for you",
+            "plansHeading": "Always at pace with your digital needs",
+            "plansSubHeading": "",
+            "seeAllPlans": "See all high-speed plans",
+            "seeAllPlansDisplay": "false",
+            "viewAllPlans": "View all plans"
+        },
+        "postpaid": {
+            "bannerText": "Zero security deposit | Zero installation charges",
+            "bannerFooter": "Check availability",
+            "heading": "Our plans for existing users ",
+            "subText": "Enjoy unlimited internet and non-stop entertainment for as long as you want.",
+            "selectedPlans": "On selected plans, use your Jio Set-top Box's login details to watch FREE OTT videos on any device.",
+            "helpDecide": "Need help deciding?",
+            "weCanHelp": "We can help you work it out",
+            "plansHeading": "Speeds as per your digital needs ",
+            "plansSubHeading": "",
+            "seeAllPlans": "See all high-speed plans",
+            "seeAllPlansDisplay": "false",
+            "viewAllPlans": "View all plans"
+        }
+    },
+    "noRateFoundTxt": "No rate found",
+    "minutesTxt": "Minutes",
+    "dataTxt": "Data",
+    "speedPostFupTxt": "Speed post FUP",
+    "searchCountryTxt": "Select country",
+    "IrHeading": "International Roaming plans",
+    "IrSubHeading": "Find the best plan and PayGo rates",
+    "findPlanBtn": "Find a plan",
+    "standardPayGoTxt": "Standard PayGo Rates",
+    "internationalCallingTxt": "International WiFi Calling T&C",
+    "dwldUserGuideurl": "https://myjiostatic.cdn.jio.com/jio/international-roaming-user-guide-20052022.pdf",
+    "dwldUserGuide": "Download User Guide",
+    "userGuideUrl": "https://www.jio.com/international_roaming_user_guide.pdf",
+    "whatsappUrl": "https://api.whatsapp.com/send?phone=917018899999&text=Hi&lang=en&utm_source=jio.com&utm_medium=IRDiscovery",
+    "irPhoneNo": "+917018899999",
+    "irTcTxt": "IR Plans T&C",
+    "faqTxt": "FAQ",
+    "faqTxtIR": "FAQs on International Roaming packs",
+    "faq1Txt": "What is MyJio app and what can I use it for?",
+    "faq2Txt": "How do I access MyJio?",
+    "faq3Txt": "How do i check my data balance?",
+    "faq4Txt": "Can I access MyJio with no data balance left?",
+    "faq1InFlightTxt": "Do I have to activate IR service to be able to use In-Flight services?",
+    "faq1Subtext": "No. You only have to recharge with the In-Flight pack to be able to use In-Flight Data, Voice and text services. Your IR service will get activated on recharge of the In-Flight Pack automatically.",
+    "faq2InFlightTxt": "Will I be charged for incoming calls while using In-flight service?",
+    "faq2Subtext": "Incoming calls are not allowed in Jio Inflight service. Only Inflight Data, Outgoing voice and SMS services are available, to the active In-Flight Pack users.",
+    "faq3InFlightTxt": "I am an In-Flight Pack user, will I be charged for incoming messages while on In-Flight?",
+    "faq3SubText": " All incoming text messages are free for In-Flight pack users. For non-pack users In-Flight services are not available and hence, incoming messages cannot be received.",
+    "faq4InFlightTxt": "I have recharged with an In-Flight Pack. Which all outgoing voice calls I can make? ",
+    "faq4Subtext": " All voice outgoing calls (except calls to satellite, premium IR numbers, Short codes, and special numbers) are allowed.",
+    "filterTxt": "Filter",
+    "unlimitedPacksTxt": "Unlimited Packs",
+    "showPlanTxt": "Show Plans",
+    "filtersAppliedTxt": "2 filters applied",
+    "showingResultTxt": "Showing 7 results",
+    "packPlanTxt": "Pack and Plan pricing",
+    "viewAllTxt": "View all",
+    "userGuideTxt": "User Guide",
+    "generalInfoTxt": "General Information",
+    "localCallTxt": "Local Call (Rs/Min)",
+    "callIndiaTxt": "Call to India (Rs/Min)",
+    "restWordTxt": "Rest of the world (Rs/Min)",
+    "incomingCallTxt": "Incoming Call (Rs/Min)",
+    "outGoingSmsTxt": "Outgoing SMS (Rs/SMS)",
+    "mobileDataTxt": "Mobile Data (Rs/10 KB)",
+    "allPrepaidPlans": "Other Prepaid plans",
+    "allPostpaidPlans": "Other Postpaid plans",
+    "internationalTxt": "International",
+    "roamingTxt": "Roaming plans",
+    "searchCountry": "Search country",
+    "noResultsFound": "No results found",
+    "countryISDLabel": "Country area codes",
+    "priceISDLabel": "Price",
+    "isdPlanMobileTxt": "ISD mobile plans",
+    "filterCountryTxt": "Search country",
+    "search": "Search",
+    "checkPayGoRates": "Check the Standard PayGo rates",
+    "here": "here",
+    "noPayRateFound": "Standard PayGo Rates not found",
+    "notes": "Notes",
+    "irNoteList": [
+        "Child account customers will have to buy suitable international roaming pack to make usage in international destination.",
+        "International Roaming services do not work on JioFi & JioPhone device.",
+        "The pack benefits are applicable only on the preferred partner network in the visited country, if any other partner is chosen then standard rates will be applicable.",
+        "Calling US toll-free numbers starting with 1800, 1833, 1844, 1855, 1866, 1877 & 1888, while on International roaming in US will be charged at local rate of Rs.2/min. The international roaming customers calling these numbers from any other country apart from US will be charged at applicable Rest of World (ROW) PayGo Rates for the said country."
+    ],
+    "irNotes1": "Child account customers will have to buy suitable international roaming pack to make usage in international destination.",
+    "irNotes2": "International Roaming services do not work on JioFi & JioPhone device.",
+    "irNotes3": "The pack benefits are applicable only on the preferred partner network in the visited country, if any other partner is chosen then standard rates will be applicable.",
+    "irNotes": "<div style='margin: 10px auto;'><div>International Roaming notes:</div><div>1.Child account customers will have to buy suitable international roaming pack to make usage in international destination.</div><div>2. The pack benefits are applicable only on the preferred partner network in the visited country, if any other partner is chosen then standard rates will be applicable.</div><div>3. Incoming from any country at Re. 1/Min. Outgoing calls over Wi-Fi calling are allowed for call back to India only.</div><div>4. In-flight benefits are applicable only for one way trip for the duration of 24 hrs inclusive of the pack validity (for selective IR Voice and Data Packs).</div> <div>5. Calling US toll-free numbers starting with 1800, 1833, 1844, 1855, 1866, 1877 & 1888, while on International roaming in US will be charged at local rate of Rs.2/min. The international roaming customers calling these numbers from any other country apart from US will be charged at applicable Rest of World (ROW) PayGo Rates for the said country.</div><div>6. During international roaming, you are advised to be extra careful to prevent wrong dialling of calls from your mobile phones. Emergency calls can get triggered in some mobile phones due to unintentional long pressing of certain numeric keys or power button. Please note, false or unintentional calling to emergency numbers can result in strict penal action in some countries.</div> <div>7. International Roaming services do not work on JioFi & JioPhone devices.</div><div><br></div></div>",
+    "isdNotesPrepaid": "<ol data-testid='irnote-ul'><li>You can enjoy great rates for ISD calls for 230 countries across 14693 country area codes using Jio International Service.</li><li>The monetary value offered in ISD Combo Pack can be used only for making ISD calls as per applicable tariffs &amp; send ISD SMS @ Rs.5/SMS.</li><li>The ISD Combo Pack also offers 5 International SMSs free in addition to the talk time benefit.</li><li>In order to make an INMARSAT/SATELLITE call, a talk-time balance of more than Rs.600 is required, in case there is no sufficient balance, click <a aria-label='open jiolink topup plans in a new tab'  target='_blank' aria-label='open jio topup plans in a new tab' href='https://www.jio.com/selfcare/plans/mobility/prepaid-plans-list/?category=Top-up&categoryId=VG9wLXVw' rel='noreferrer'>https://www.jio.com/dl/topup</a> to recharge your account with suitable “Top Up voucher”.</li></ol>",
+    "isdNotesPostpaid": "<ol data-testid='irnote-ul'><li>You can enjoy great rates for ISD calls for 230 countries across 14693 country area codes using Jio International Service.</li><li>The monetary value offered in ISD Combo Pack can be used only for making ISD calls as per applicable tariffs &amp; send ISD SMS @ Rs.5/SMS.</li><li>The ISD Combo Pack also offers 5 International SMSs free in addition to the talk time benefit.</li><li>In order to make an INMARSAT/SATELLITE call, credit limit of more than Rs.600 is required, in case there is no sufficient credit limit on your account, click <a aria-label='open postpaid billpay plans in a new tab'  target='_blank' aria-label='open postpaid billpay plans in a new tab' href='https://www.jio.com/selfcare/plans/mobility/postpaid-plans-list/?category=Bill-Pay&categoryId=Qm94LVBheW1lbnQ=' rel='noreferrer'> https://www.jio.com/dl/billpay </a> to make an advance payment.</li></ol>",
+    "isdNotes1": "You can enjoy great rates for ISD calls for 230 countries across 14736 country area codes using Jio International Service.",
+    "isdNotes2": "The monetary value offered in ISD Combo Pack can be used only for making ISD calls as per applicable tariffs & send ISD SMS @ Rs.5/SMS. The ISD Combo Pack also offers 5 International SMSs free in addition to the talk time benefit.",
+    "isdNotes3": "ISD minutes entitlement available in the ISD Minute pack, can be consumed only for ISD calling to the specified country area codes of the pack covered country/countries.",
+    "isdNotes4": "In order to make an INMARSAT/SATELLITE call:- For Postpaid user - credit limit of more than Rs.600 is required, in case there is no sufficient credit limit on your account, click ",
+    "isdNotes5": " to make an advance payment. For Prepaid user - a talk-time balance of more than Rs.600 is required, in case there is no sufficient balance, please recharge your account with suitable “Top-up” voucher. ",
+    "billPayLink": " https://www.jio.com/dl/billpay ",
+    "billPayLinkUrl": "https://www.jio.com/dl/billpay",
+    "billPayLinkAriaLabel": "Make an advance payment for your Jio account open in a new window",
+    "inFlightNotesPostpaid": "<ol data-testid='irnote-ul'><li>Applicable for 22 International Partner Airlines</li><li>Pack benefits are only applicable on our Partner Airlines and destination. Please review the same by clicking ‘View Details’ before purchasing the pack</li><li>Data and SMS services are available in all our Partner Airlines. However, voice services are available only in select Airlines.</li><li>Incoming calls are not allowed on these packs</li><li>Incoming SMS is Free</li><li>Usage entitlements applicable only for Inflight communications</li><li>Data speed may vary from Airline to Airline</li><li>Voice data and SMS service availability will differ from airline to airline, please check the detail before opting the pack</li></ol>",
+    "inFlightNotesPrepaid": "<ol data-testid='irnote-ul'><li>Applicable for 22 International Partner Airlines</li><li>Pack benefits are only applicable on our Partner Airlines and destination. Please review the same by clicking ‘View Details’ before purchasing the pack</li><li>Data and SMS services are available in all our Partner Airlines. However, voice services are available only in select Airlines.</li><li>Incoming calls are not allowed on these packs</li><li>Incoming SMS is Free</li><li>Usage entitlements applicable only for Inflight communications</li><li>Data speed may vary from Airline to Airline</li><li>Voice data and SMS service availability will differ from airline to airline, please check the detail before opting the pack</li></ol>",
+    "inFlightNotes1": "Applicable for 22 International Partner Airlines",
+    "inFlightNotes2": "Pack benefits are only applicable on our Partner Airlines and destination. Please review the same by clicking ‘View Details’ before purchasing the pack",
+    "inFlightNotes3": "Data and SMS services are available in all our Partner Airlines. However, voice services are available only in select Airlines.",
+    "inFlightNotes4": "Incoming calls are not allowed on these packs",
+    "inFlightNotes5": "Incoming SMS is Free",
+    "inFlightNotes6": "Usage entitlements applicable only for Inflight communications",
+    "inFlightNotes7": "Data speed may vary from Airline to Airline",
+    "inFlightNotes8": "Voice data and SMS service availability will differ from airline to airline, please check the detail before opting the pack",
+    "inFlightTnc": "In-Flight service T&C",
+    "irCategoryCheckText": "international",
+    "noPayGoRateText": "Data not available. Please check again in some time.",
+    "isdCategoryCheckText": "isd",
+    "jioPhoneCategoryCheckText": "jiophone",
+    "selectedCountries": "{{n}} countries selected",
+    "selectCountry": "Choose country",
+    "countryBenefits": "Pay as you go rates",
+    "dataUnavailable": "Data not available. Please check again in some time",
+    "payAsGoRates": " Pay as you go rates",
+    "MOBILITYPOSTPAIDplanHeader3": "BENEFITS",
+    "MOBILITYPOSTPAIDheadingText": "Top-selling postpaid plans",
+    "MOBILITYPOSTPAIDtype": "JioPlus Plans",
+    "MOBILITYPREPAIDplanHeader3": "DATA",
+    "MOBILITYPREPAIDheadingText": "Find India's most-loved plans here",
+    "MOBILITYPREPAIDtype": "Popular Plans",
+    "FIBERPREPAIDplanHeader3": "DATA",
+    "FIBERPREPAIDheadingText": "Here’re some of the thoughtfully curated home internet plans",
+    "FIBERPREPAIDtype": "Here’re some of the thoughtfully curated plans",
+    "FIBERPOSTPAIDplanHeader3": "DATA",
+    "FIBERPOSTPAIDheadingText": "Packed with incredible experiences",
+    "FIBERPOSTPAIDtype": "Packed with incredible experiences",
+    "sortBy": "Sort by",
+    "price": "Price",
+    "tAndCWireless": "International WiFi Calling T&C",
+    "nothingFound": "We searched far and wide and couldn’t find what you were looking for. Try something else.",
+    "confirmTextMpin": "Please confirm your recharge details",
+    "noSearchResultsFound": "No Countries available",
+    "countryCodes": "Country Area codes",
+    "searchWithArea": "Search with area code",
+    "noResults": "No results",
+    "displayTrue5g": "true",
+    "5gImg": "5GTag.svg",
+    "5gHtml": "",
+    "payAsGoText": "Standard PayGo Rates",
+    "clickHereToCheck": "Click here to check",
+    "back": "Back",
+    "payGoRates": "Standard PayGo Rates",
+    "country": "Country",
+    "localCall": "Local Call (Rs/Min)",
+    "callToIndia": "Call to India (Rs/Min)",
+    "rs/min": "(Rs/Min)",
+    "rs/sms": "(Rs/SMS)",
+    "rs/10kb": "(Rs/10 KB)",
+    "restofWorld": "Rest of The World (Rs/Min)",
+    "incomingCall": "Incoming Call (Rs/Min)",
+    "outgoingSms": "Outgoing SMS (Rs/SMS)",
+    "mobileData": "Mobile Data (Rs/10 KB)",
+    "disneyHotstarCategoryCheckText": "disney",
+    "jioPhoneCategory": "JioPhone",
+    "disneyHotstarCategory": "Disney+ Hotstar Plans",
+    "fiberAnnualCategoryCheckText": "Annual",
+    "fiberMonthlyCategoryCheckText": "Monthly",
+    "jioLinkCheckText": "jiolink",
+    "jioSaavnCheckText": "JioSaavn Pro",
+    "inFlightCheckText": "in-flight",
+    "postpaidMainPlanCheckText": "jioplus plans",
+    "getNowList": [
+        "main plan",
+        "security deposit plan",
+        "non security deposit plan",
+        "other postpaid plans",
+        "postpaid plans",
+        "backup offer",
+        "jioplus plans"
+    ],
+    "fiberPostpaidRechargeRedirection": "isd,data sachet",
+    "bookNow": "Book Now",
+    "getNow": "Get Now",
+    "fiberPostpaidRedirectUrl": "https://www.jio.com/selfcare/interest/airfiber/?utm_source=Jiocom&utm_medium=Postpaid",
+    "postpaidGetNowRedirectUrl": "https://www.jio.com/selfcare/interest/sim/?source=postpaid",
+    "jioSaavnRedirectUrl": "https://www.jiosaavn.com/pro/?utm_source=jiowebsite&utm_medium=jiosaavnsubsciption&utm_campaign=jiowebsiteprosubscription?referrer=&shortlink=c0c3d9f7&pid=MyJio&c=JioWebsite&af_channel=JioSaavnSubscriptionPage&af_adset=ProPurchase",
+    "faq": {
+        "packAndPlanPricing": [
+            {
+                "titleText": "Are there any subscription or rentals charges for IR service for Prepaid Plans?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div><div><div><div><div><div>There are no subscription or monthly rentals for IR service.</div></div></div></div></div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "How will I be charged for usage while roaming internationally?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div><div>International Roaming usage charges will be applicable based on the location where you are travelling in, the roaming network used and the kind of usage (Outgoing Local, Call back to India, Outgoing International, Incoming Calls, SMS & Data)</div><div>Jio IR charges are applicable as per the following two options:</div><ul style='list-style:disc!important'><li>Pay Go IR Rates – Standard rates available as default for prepaid & Postpaid Jio customers<li>IR Packs – Subscription based</ul><div>Depending on the usage need, our customers can avail Jio IR Pay Go service or subscribe to IR Packs:</div><ul style='list-style:disc!important'><li>For low to moderate IR usage across all countries, IR Pay Go service is recommended with rates starting as low as ₹2 per min. Please check Standard IR Rates at the ‘International Roaming (IR) Tariff’ <a href='https://www.jio.com/selfcare/plans/mobility/jio-international-roaming-plans/' target='_blank'>here</a>.<li>For medium to high usage in selected countries, customers can subscribe IR Packs. For more details on IR packs, please click <a href='https://www.jio.com/selfcare/plans/mobility/jio-international-roaming-plans/?country=check' target='_blank'>here</a>.</ul><div>Kindly note, child account customers will have to buy suitable international roaming pack to make usage in international destination and cannot make usage on PayGo rates.</div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "What are the different International Roaming Prepaid Packs offered by Jio?",
+                "descText": "<div class='pkv-search-answer-truncate'><div><div><div><div><div>Jio offers you various IR pack options which can be purchased as per your usage requirement post selecting the visited country as shown below:</div><ul style='list-style:disc!important'><li><strong>Global Packs:</strong> ₹1101 and ₹1102 Packs; applicable in 150+ countries</li><li><strong>IR Voice & Data Packs:</strong> 4 validity options; applicable in up to 50+ countries</li><li><strong>Annual IR Pack:</strong> ₹2799 Pack; applicable in 50+ countries</li><li><strong>US, Mexico and U.S. Virgin Islands Packs:</strong> 3 validity options; applicable in 3 countries</li><li>Plans with free in-flight benefits: 2 validity options; applicable in up to 50+ countries</li><li><strong>IR Data-only Packs:</strong> 3 validity options; applicable in 90+ countries</li><li><strong>Wi-Fi Calling to India-only (Voice) Packs:</strong> 2 validity options; applicable in 150+ countries</li></ul><div>For more details on IR packs, please click <a href='https://www.jio.com/selfcare/plans/mobility/jio-international-roaming-plans/?country=check' target='_blank'>here</a>.</div></div></div></div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "What are the benefits of IR ₹1101 pack vs IR PayGo Rates?",
+                "descText": "<div class='pkv-search-answer-truncate'><div>Prepaid customer have to purchase IR Pack at least once, to activate IR services and to be able to use IR services at PayGo rates.<br>If the IR service is already activated then customer can use IR services provided the customer has sufficient monetary balance in his/her account. In such case, the customer has to recharge with Top Up voucher to get monetary balance.<br>Also, ₹1101 pack offers 5 International SMS free which can be used to send ISD SMS while in India.</div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Will I be charged for incoming messages while on International Roaming under Jio Prepaid Plans?",
+                "descText": "<div>All incoming text messages are free in International Roaming.</div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "What happens if my IR pack gets expired while roaming internationally under Jio Prepaid Plans?",
+                "descText": "<div class='pkv-search-answer-truncate'><div><div><div><div><div>You can do another recharge of the IR Pack ₹1101/₹1102 or Unlimited IR pack, through MyJio or jio.com and continue to enjoy International Roaming services.</div><div>In case you do not recharge with any of the IR packs,</div><div>1. <strong>Prepaid Customer</strong> - You will be charged at IR PayGo rates subject to availability of sufficient monetary balance (prepaid customers)</div><div>2. <strong>For Postpaid Customer - </strong>You will be charged at IR PayGo rates subject to sufficient credit limit (postpaid customers) in your account. </div></div></div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Will I be charged for incoming calls while on International Roaming?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div><div>Incoming calls are free under IR Voice and Data Packs (except ₹1,499) pack users.</div><div>However, incoming calls are charged for customers using IR Global Packs such as ₹1101/₹1102 and or IR PayGo Rates.</div><div>Please check Standard IR Rates at the ‘International Roaming (IR) Tariff’ <a href='https://www.jio.com/selfcare/plans/mobility/jio-international-roaming-plans/' target='_blank'>here</a>.</div><div>For more details on IR packs, please click <a href='https://www.jio.com/selfcare/plans/mobility/jio-international-roaming-plans/?country=check' target='_blank'>here</a>.</div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": " Will I be charged for Data while on International Roaming?",
+                "descText": "<div class='pkv-search-answer-truncate'><div><div>Data is not chargeable if your pack has data benefits. However after pack benefits get exhausted data speed will be reduced to 64 kbps until pack expiry or if no pack is purchased, Standard PayGo Rates are applicable based on the visited country. To avoid unintentional data usage charges, it is suggested to disable background data.</div><div>Here’re the IR pack options as per your usage needs:</div><ul style='list-style:disc!important'><li>Global Packs: ₹1101 and ₹1102 Packs; applicable in 150+ countries</li><li>IR Voice & Data Packs: 4 validity options; applicable in up to 50+ countries</li><li>Annual IR Pack: ₹2799 Pack; applicable in 50+ countries</li><li>US, Mexico and U.S. Virgin Islands Packs: 3 validity options; applicable in 3 countries</li><li>Plans with free in-flight benefits: 2 validity options; applicable in up to 50+ countries</li><li>IR Data-only Packs: 3 validity options; applicable in 90+ countries</li><li>Wi-Fi Calling to India-only (Voice Packs) - 2 validity options, applicable in 150+ countries</li></ul><div>To recharge or to know more about IR packs, please click <a href='https://www.jio.com/selfcare/plans/mobility/jio-international-roaming-plans/?country=check' target='_blank'>here</a>.</div></div></div>",
+                "linkUrl": ""
+            }
+        ],
+        "userGuide": [
+            {
+                "titleText": "Android - Device Settings - Network Mode Selection",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/how-to-set-up-android-device-network-mode-selection"
+            },
+            {
+                "titleText": "Android - Unable to access data in International Roaming",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/unable-to-access-data-in-international-roaming"
+            },
+            {
+                "titleText": "Android - No Network in International Roaming",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/android-no-network-in-international-roaming"
+            },
+            {
+                "titleText": "Android (Physical Sim) - Disable Call forwarding",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/android-disable-call-forwarding-in-international-roaming"
+            },
+            {
+                "titleText": "Android - Wi-Fi Calling",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/android-wi-fi-calling-in-international-roaming"
+            },
+            {
+                "titleText": "iPhone (Physical Sim) - No Network in IR",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/iphone-no-network-in-international-roaming"
+            },
+            {
+                "titleText": "iPhone (E Sim) - No Network in IR",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/iPhone-e-sim-no-network-in-ir"
+            },
+            {
+                "titleText": "iPhone (Physical Sim) - Disable Call forwarding",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/iphone-disable-call-forwarding-in-international-roaming"
+            },
+            {
+                "titleText": "iPhone - Wi-Fi Calling",
+                "descText": "",
+                "linkUrl": "https://www.jio.com/iphone-wi-fi-calling-in-international-roaming"
+            }
+        ],
+        "generalInfo": [
+            {
+                "titleText": "What is International Roaming under Jio Prepaid Plans?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div>International Roaming is a service which allows you to use your Jio SIM while travelling to another country outside India. With your Jio SIM you can travel 120+ countries and enjoy seamless voice, data and SMS service experience.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Will my Jio SIM work in all countries under Jio Prepaid Plans?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div>Jio International Roaming service is available in 120+ countries. You can visit our website www.jio.com to check the list of countries where International Roaming service is currently available.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": " How do I check my voice, SMS or data usage on International Roaming?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div style='color:#58585b'>You can check your usage details on MyJio or jio.com. Login into your account, click the 'Usage' tab to check your usage details.<br>Note that your usage details are not real time and will have to check after few hours for recent 4G data usage details.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "What settings should I do if I am unable to get network in another country apart from 120+ Countries which is listed?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div><div style='color:#58585b'><div>You will be able to latch onto the foreign network automatically if your smartphone is on auto network selection. If you are unable to get network in the country apart from 120+ countries listed in below PDF,then se follow simple steps related to settings mentioned below:</div><div><a href='https://myjiostatic.cdn.jio.com/jio/plan/Direct_Country_and_Partner_Name_22072020.pdf' target='_blank'>Click Here</a> for applicable list of countries</div><div><div><strong>Settings to be performed if you are in a country apart from 120+ countries listed in the above PDF:</strong></div><div><strong>iPhone:</strong></div><ul style='list-style:disc!important'><li>Step 1 :<ul style='list-style:circle!important'><li>Go to Settings –> Carriers –> and select “Automatic”<li>Go to Settings –> Mobile Data –> and select Data Roaming as &quot;ON&quot;</ul><li>Step 2 : In case SIM does not register to network automatically, select the network manually from the handset settings menu<ul style='list-style:circle!important'><li>Settings –> Carrier –> switch off automatic –> select available operator (refer to the list of operators in visited country)</ul><li>Step 3 : Incase SIM still does not register to network after following Step 1 & Step 2 then switch iPhone on International IMSI<ul style='list-style:circle!important'><li>Home –> Settings –> Phone –> SIM Application –> International Roaming -> &quot;ON&quot;</ul></ul><div><strong>Android:</strong></div><ul style='list-style:disc!important'><li>Step 1 : Ensure that in your mobile device, the 'Preferred Network' type is set to GSM/WCDMA/LTE<li>Step 2 : If Device does not register automatically then turn off 'Automatic' and select 'Available network'<ul style='list-style:circle!important'><li>Settings –>More->Mobile network-> Network Operators (refer to the list of operators in visited country)</ul><li>Step 3 :If still not registered then look for Jio4G/ STK available on Device Home screen select STK /Jio4G Menu<ul style='list-style:circle!important'><li>Within STK / Jio4G select International Roaming and select &quot; ON &quot; <li>Wait for 5 minutes and device will register to network</ul></ul><div> </div></div></div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Will prepaid card of J&K, Assam & North East work when in International Roaming under Jio Prepaid Plans?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div style='color:#58585b'>No. As per Indian Regulations, Prepaid subscribers of J&K, Assam & North East should not be allowed to use International Roaming service.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Will I be able to make Video calls in International Roaming under Jio Prepaid Plans?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div>International Wi-Fi Calling allows you to make video calls on any Jio number. To know more about our Value Packs with WiFi Calling, <a href='https://www.jio.com/jio-prepaid-international-roaming-plans' target='_blank'>click here</a></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Can I activate the International Roaming service after reaching another country? If yes, what settings do I need to check on my device?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div><div style='color:#58585b'> <div><div>You can buy the IR pack even when you are in an international location. After the pack purchase, your phone will stop receiving signals once the activation process begins. Your phone will have to be restarted for your IR settings to be processed.</div><div><a href='https://myjiostatic.cdn.jio.com/jio/plan/Direct_Country_and_Partner_Name_22072020.pdf' target='_blank'>Click Here</a> for applicable list of countries</div></div><div><div><div><br><strong>Post Pack Purchase ( Prepaid & Postpaid) /IR Activation (Postpaid) in the below mentioned countries, if you are unable to register to network then follow the below steps:</strong></div><div> </div><div><strong>iPhone:</strong></div><div style='color:#58585b'><ul style='list-style:disc!important'><li>Step 1 :<ul style='list-style:circle!important'><li>Go to Settings –> Carriers –> and select “Automatic”<li>Go to Settings –> Mobile Data –> and select Data Roaming as 'ON'</ul><li>Step 2 : In case SIM does not register to network automatically, select the network manually from the handset settings menu<ul style='list-style:circle!important'><li>Settings –> Carrier –> switch off automatic  –> select available operator (refer to the list of operators in above PDF</ul><li>Step 3 : Incase SIM still does not register to network after following Step 1 & Step 2 then switch iPhone on International IMSI<ul style='list-style:circle!important'><li>Home –> Settings –> Phone –> SIM Application –> International Roaming -> OFF</ul></ul><div><strong>Android:</strong></div><ul style='list-style:disc!important'><li>Step 1 : Ensure that in your mobile device, the 'Preferred Network' type is set to GSM/WCDMA/LTE<li>Step 2 : If Device does not register automatically then turn off 'Automatic' and select 'Available network'<ul style='list-style:circle!important'><li>Settings –>More->Mobile network-> Network Operators (refer to the list of operators in above PDF)</ul><li>Step 3 :If still not registered then look for Jio4G/ STK available on Device Home screen select STK /Jio4G Menu<ul style='list-style:circle!important'><li>Within STK / Jio4G select International Roaming and select 'OFF'<li>Wait for 5 minutes and device will register to network</ul></ul></div></div></div></div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Will VAS services like JioTunes & Missed Call Alert work on International Roaming?",
+                "descText": "<div class='pkv-search-faq-answer'><div class='pkv-search-answer-truncate'><div style='color:#58585b'>Yes, Value Added Services which are active on your Jio number like JioTunes or Missed Call Alert will work while on International Roaming.</div></div></div>",
+                "linkUrl": ""
+            }
+        ],
+        "irInFlightPricing": [
+            {
+                "titleText": "What are the benefits/entitlements of the Jio In-Flight Packs?",
+                "descText": "<div class= 'pkv-search-faq-answer ' style= ' '><div class= 'pkv-search-answer-truncate '><div style= 'color: #58585b; '>Jio offers 3 In-Flight Communication (IFC) packs to suit your need 195, 295 and 595. These are hybrid packs and can be subscribed by both prepaid and postpaid Jio mobile customers.<br></div><table border= '1 '><tbody align= 'center '><tr><td><strong>Offer name</strong></td><td><strong>In-Flight Pack – ₹195</strong></td><td><strong>In-Flight Pack – ₹295</strong></td><td><strong>In-Flight Pack – ₹595</strong></td></tr><tr><td><strong>MRP</strong></td><td>₹195</td><td>₹295</td><td>₹595</td></tr><tr><td><strong>Pack Type</strong></td><td>Hybrid pack</td><td>Hybrid pack</td><td>Hybrid pack</td></tr><tr><td><strong>Pack Entitlement</strong></td><td><strong>Data</strong> - 250 MB<br><strong>Outgoing calls</strong> - 100 mins<br><strong>SMS</strong> - 100 SMS<br><br>Please note that usage entitlements applicable only for In-Flight Packs</td><td><strong>Data</strong> - 500 MB<br><strong>Outgoing calls</strong> - 100 mins<br><strong>SMS</strong> - 100 SMS<br><br>Please note that usage entitlements applicable only for In-Flight Packs</td><td><strong>Data</strong> - 1 GB<br><strong>Outgoing calls</strong> - 100 mins<br><strong>SMS</strong> - 100 SMS<br><br>Please note that usage entitlements applicable only for In-Flight Packs</td></tr><tr><td><strong>Validity</strong></td><td>1 day*</td><td>1 day*</td><td>1 day*</td></tr><tr><td><strong>Incoming calls</strong></td><td>In-Flight incoming calls are not allowed on this pack</td><td>In-Flight incoming calls are not allowed on this pack</td><td>In-Flight incoming calls are not allowed on this pack</td></tr><tr><td><strong>Beyond Entitlement</strong></td><td>In-Flight usage not allowed<br><br>You can recharge with additional pack to get the In-Flight Pack entitlement</td><td>In-Flight usage not allowed<br><br>You can recharge with additional pack to get the In-Flight Pack entitlement</td><td>In-Flight usage not allowed<br><br>You can recharge with additional pack to get the In-Flight Pack entitlement</td></tr><tr><td align= 'left ' colspan= '4 '>*1 day is 24 hours, starting from 1st usage in the plane.<br><br>Incoming SMS are allowed</td></tr></tbody></table><div> </div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Do I have to activate IR service to be able to use In-Flight services?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'>No. You only have to recharge with the In-Flight pack to be able to use In-Flight Data, Voice and text services. Your IR service will get activated on recharge of the In-Flight Pack automatically.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "I am an In-Flight Pack user, will I be charged for incoming messages while on In-Flight?",
+                "descText": "<div style='color: #58585b;'> All incoming text messages are free for In-Flight pack users. For non-pack users In-Flight services are not available and hence, incoming messages cannot be received.</div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "What happens if my In-Flight Pack gets expired?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'><div>In-Flight Pack offers limited entitlements of Data, Voice and text usage.</div><div></div><ul style='list-style:disc!important;'><li>You may choose suitable In-Flight pack as per your In-Flight usage requirements</li><li>You can also do multiple recharges of In-Flight Pack</li><li>You can do another recharge of In-Flight pack through MyJio or jio.com before expiry of your existing IFC pack and exhaustion of data entitlement</li></ul><div></div><div>Please note that In-flight services are available only to In-Flight pack users as long as validity and entitlements are available. In-flight services are not available on PayGo rates.</div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Will I be charged for incoming calls while using In-flight service?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'>Incoming calls are not allowed in Jio Inflight service. Only Inflight Data, Outgoing voice and SMS services are available, to the active In-Flight Pack users.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "I have recharged with an In-Flight Pack. Which all outgoing voice calls I can make?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'>All voice outgoing calls (except calls to satellite, premium IR numbers, Short codes, and special numbers) are allowed.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "I have recharged with an In-Flight Pack, when will the pack validity start?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'><div><div>Your pack will remain in queue until you make a call/data/SMS while in the flight. On the first usage instance on the In-Flight Pack, the pack validity starts and remains valid for next 24 hours from that time.</div><div>&nbsp;</div></div><div>Please note In-flight services network will be available only in the covered flight and when your flight attains height of 20,000 feet above the ground.</div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "I am a Postpaid customer, can I buy prepaid In-Flight pack?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'><div>Yes, you can buy prepaid In-Flight Pack. Steps to purchase In-Flight Pack are given below.</div><br><div><strong><u>MyJio App</u></strong><ul style='list-style:square!important;'><li>Open MyJio app</li><li>Tap on ‘Add on packs’ and tap on Explore Jio Pre-on-Post plans</li><li>Tap on ‘International’ from the top</li><li>Click on Inflight connectivity packs</li><li>Select the pack which you want to recharge</li><li>Tap on buy and select the payment mode and make the payment</li></ul></div><div><strong><u>Jio.com</u></strong><ul style='list-style:square!important;'><li>Open <a aria-label='open Jio website in a new tab' href='https://www.jio.com/' target='_blank'>www.jio.com</a></li><li>Click on Plans, and navigate to the ‘International Roaming’ link</li><li>Select the visiting country from the drop down and click on the ‘Search’ icon</li><li>From the packs available choose – ‘In-Flight Connectivity’ packs</li><li>Choose your pack as per your need and click on ‘Buy’</li></ul></div><div>Post recharge, your IR services will be automatically activated along with the IR pack.</div><br><div><strong><u>Jio Store/ Jio Retailer</u></strong><ul style='list-style:square!important;'><li>You can visit our Jio store or Jio Retailer to recharge your Jio number with our In-Flight Pack</li><li>Post recharge your IR services will be automatically activated along with the In-Flight pack</li></ul></div></div></div></div>",
+                "linkUrl": ""
+            }
+        ],
+        "activateInFlight": [
+            {
+                "titleText": "What is International Roaming In-Flight service?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'><div>Jio Inflight service allows you to stay connected in the covered flight at above 20000 feet. You need to recharge with Jio prepaid in-flight communication Packs before onboarding the flight.</div><div></div><div>Customers with active In-flight connectivity (IFC) Packs, will be able to use data, outgoing voice calls and SMS (wherever applicable) as per the pack entitlement quota available.</div><div></div><div>Please check the list of airlines/international flights in which you can use the inflight service on <a aria-label='open Postpaid inflight plans in a new tab' href='https://www.jio.com/selfcare/plans/mobility/postpaid-plans-list/?category=In-Flight%20Packs&categoryId=SW4tRmxpZ2h0IFBhY2tz' target='_blank'>https://www.jio.com/selfcare/plans/mobility/postpaid-plans-list/?category=In-Flight%20Packs&categoryId=SW4tRmxpZ2h0IFBhY2tz</a></div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "How can I use Jio IFC Packs and the steps activate IFC Packs?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'><div>To use IFC Packs providing inflight data, outgoing voice calls and SMS, <strong>you have to recharge with the IFC Packs (applicable for both prepaid and postpaid customers) before boarding the flight</strong> when connected to Jio network.</div><div></div><div>Once you are in the flight and the flight has reached 20,000 feet and above, follow these steps:<ul style='list-style:lower-alpha!important;'><li>Switch on your phone with Airplane Mode off</li><li>Your phone will automatically connect to the AeroMobile network. The network name may differ dependent on the handset</li><li>If your phone does not connect to the AeroMobile network automatically you will need to go to ‘Carrier’ in your phone settings and manually select AeroMobile</li><li>Ensure Data Roaming is on to use data services</li><li>Once connected, you will receive a welcome text and pricing information</li><li>You can now use your mobile phone to call, text, email and surf the internet*</li></ul></div><div>Incoming calls are not allowed. You will need to disable Wi-Fi connectivity to use mobile data. As a courtesy to fellow passengers, please keep your phone on vibrate.</div><div></div><div>*Please note - some applications can download data even when you are not actively using them, and you may be charged as a result. Manage your application settings to help avoid these costs. International Roaming rates apply.</div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Can I recharge with the IFC Packs after reaching another country?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'>Yes, you can recharge with the In-flight pack on jio.com/ MyJio by connecting to either a mobile or Wi-Fi network, just before boarding your flight.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "What is the Data speed I will get in the IFC Packs?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'>The network speed of In-Flight connectivity is dependent on the in-flight network operators (OnAir or AeroMobile) and the regulations governing air travel. The in-flight network operators are constantly reviewing and innovating their services to provide a better surfing experience for the customers.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "Can I use IFC Packs while the plane is in Indian Airspace?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'>No, as per regulation In-Flight Communication (IFC) services are currently not available while you are in Indian Air Space.</div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "In which all Airlines I can use Jio IFC Packs?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'><div>In below given Airlines, you can use Jio IFC Packs. Data and SMS services are available in all Airlines. However, voice services are available in select Airlines.</div><div><div>All services = Voice, SMS and Data</div><div></div><table border='1'><tbody align='center'><tr><td><strong>#</strong></td><td width='130'><strong>Partner Airlines</strong></td><td><strong>Airports Served</strong></td><td width='130'><strong>Services Enabled</strong></td></tr><tr><td>1</td><td>Aer Lingus</td><td>Scheduled transatlantic routes between Ireland and Orlando, Chicago, Boston, San Francisco, Washington DC, Newark, Los Angeles, Miami, Seattle, New York and Toronto.</td><td>Data and SMS</td></tr><tr><td>2</td><td>Air Serbia</td><td>AeroMobile services are available on flights from Air Serbia’s Belgrade hub to New York.</td><td>All Services</td></tr><tr><td>3</td><td>Alitalia</td><td><strong>New Delhi</strong> AeroMobile services are available on international flights, to destinations including New York, Miami and South America from Alitalia’s hub airports Milan and Rome</td><td>All Services</td></tr><tr><td>4</td><td>Asiana Airlines</td><td>Asiana Airlines’ in-flight mobile phone network is available on flights from its Seoul hub to China, Japan, Philippines, Singapore and the United States.</td><td>SMS and Voice<br>No Data</td></tr><tr><td>5</td><td>Biman Bangladesh Airlines</td><td><strong>New Delhi; West Bengal</strong> AeroMobile services on selected flights to global destinations from its Dhaka hub</td><td>All Services</td></tr><tr><td>6</td><td>Cathay Pacific</td><td>Connected flights will depart from Cathay Pacific’s Hong Kong hub to destinations including Bangkok, Singapore, Osaka and other long-haul destinations.</td><td>Data and SMS</td></tr><tr><td>7</td><td>Egypt Air</td><td><strong>New Delhi</strong> EgyptAir offer AeroMobile services on selected flights to Europe, USA, Canada, South Africa and Asia.</td><td>All Services</td></tr><tr><td>8</td><td>Emirates</td><td><strong>New Delhi; Bangalore; Chennai; Mumbai and more</strong> AeroMobile is available on over 300 flights every day, to and from Dubai.</td><td>All Services</td></tr><tr><td>9</td><td>Etihad Airways</td><td><strong>New Delhi; Bangalore; Chennai; Mumbai and more</strong> AeroMobile services are available on flights to and from Abu Dhabi. The services are subject to airline scheduling, and cannot be guaranteed, please check onboard announcements for connectivity options on your flight.</td><td>All Services</td></tr><tr><td>10</td><td>Euro wings</td><td>Connected flights will depart from EuroWing’s German hub in Cologne, travelling to destinations including Cuba, Phuket, Dubai and Barbados.</td><td>All Services</td></tr><tr><td>11</td><td>EVA Air</td><td>AeroMobile services are available on flights to and from Taipei, New York, Los Angeles and Vietnam.</td><td>Data and SMS</td></tr><tr><td>12</td><td>Kuwait Airways</td><td><strong>New Delhi; Mumbai</strong> The service is available on flights from Kuwait International Airport to various long-haul destinations.</td><td>All Services</td></tr><tr><td>13</td><td>Lufthansa</td><td><strong>New Delhi; Bangalore; Chennai; Mumbai</strong> Lufthansa serves routes worldwide from their Munich and Frankfurt hubs.</td><td>Data and SMS</td></tr><tr><td>14</td><td>Malaysia Airlines</td><td><strong>Mumbai</strong> Malaysia Airlines operate its connected A350 aircraft on flights to and from London Heathrow, Japan (Narita International Airport) and Hong Kong from their hub in Kuala Lumpur.</td><td>All Services</td></tr><tr><td>15</td><td>Malindo Air</td><td><strong>New Delhi; Bangalore; Chennai; Mumbai and more</strong> AeroMobile services are available on flights to and from Malaysia, Indonesia, Thailand, India, Nepal and Bangladesh.</td><td>All Services</td></tr><tr><td>16</td><td>SAS Scandinavian Airlines</td><td>SAS operates connectivity services on domestic Scandinavian routes and long haul flights to the USA, Hong Kong, China and Japan</td><td>All Services</td></tr><tr><td>17</td><td>Singapore Airlines</td><td><strong>New Delhi; Mumbai</strong> AeroMobile services are available on routes to and from Singapore including London Heathrow, Hong Kong, Australia and Tokyo</td><td>Data and SMS</td></tr><tr><td>18</td><td>SWISS</td><td>Swiss operates connectivity services on domestic Scandinavian routes and long haul flights to the USA, Hong Kong, China and Japan</td><td>All Services</td></tr><tr><td>19</td><td>TAP Air Portugal</td><td>Scheduled routes to South and Central America including; Brazil, El Salvador and Mexico.</td><td>Data and SMS</td></tr><tr><td>20</td><td>Turkish Airlines</td><td><strong>New Delhi; Mumbai; Chennai</strong> The service is available on flights from Turkish Airlines Istanbul hub to various long-haul destinations.</td><td>Data and SMS</td></tr><tr><td>21</td><td>Uzbekistan Airways</td><td>Uzbekistan Airways offer AeroMobile services on selected flights to destinations including Europe, Asia and USA</td><td>All Services</td></tr><tr><td>22</td><td>Virgin Atlantic</td><td><strong>New Delhi</strong> The service is available on selected flights from Manchester and London Heathrow</td><td>All Services</td></tr></tbody></table></div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "What if I am unable to use data services In-flight?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'><div>If your phone does not connect to the AeroMobile network automatically you will need to go to ‘Carrier’ in your phone settings and manually select AeroMobile.</div><div></div><div>Step 1: To use data services, you will need to ensure Data Roaming is On<br>Step 2: Once connected, you will receive a welcome text and pack benefits information</div><div>Step 3: You can now use your mobile phone to call, text, email and surf the internet*</div><div></div><div>*Please note that some applications can download data even when you are not actively using them, and you may be charged as a result. Manage your application settings to help avoid these costs.</div></div></div></div>",
+                "linkUrl": ""
+            },
+            {
+                "titleText": "How do I make calls when in flight, and having IFC Packs activated?",
+                "descText": "<div class='pkv-search-faq-answer' style=''><div class='pkv-search-answer-truncate'><div style='color: #58585b;'>Dial '+' followed by the country code, then key in the phone number. For example, to call from Singapore to India, dial +917018899999</div></div></div>",
+                "linkUrl": ""
+            }
+        ]
+    },
+    "viewDetails": "View details",
+    "notesText": "Notes",
+    "prepaidPlanVoucherUrl": "https://myjiostatic.cdn.jio.com/jio/plan/Mobility-Prepaid-Plan-Vouchers.pdf",
+    "postpaidPlanVoucherUrl": "https://myjiostatic.cdn.jio.com/jio/plan/Mobility-Postpaid-Plans.pdf",
+    "fiberPrepaidPlanVoucherUrl": "https://myjiostatic.cdn.jio.com/jio/plan/FTTX-Prepaid-Plan-Voucher.pdf",
+    "fiberPostpaidPlanVoucherUrl": "https://myjiostatic.cdn.jio.com/jio/plan/FTTX-Postpaid-Plan.pdf",
+    "prepaidPlanTncUrl": "",
+    "postpaidPlanTncUrl": "",
+    "fiberPrepaidPlanTncUrl": "https://www.jio.com/jcms/en-in/fiber/terms-conditions/",
+    "fiberPostpaidPlanTncUrl": "https://www.jio.com/jcms/en-in/fiber/jiofiber-postpaid-terms-and-conditions",
+    "isdTncUrl": "",
+    "irFaqCategory": "IR - In-Flight Pricing",
+    "activateInFlight": "How to activate In-Flight",
+    "inFlightTncUrl": "https://www.jio.com/jcms/en-in/in-flight-service-terms-and-conditions/",
+    "standardPayGoLinkUrlTxt": "https://myjiostatic.cdn.jio.com/jio/plan/IR-Standard-PayGo-Rates.pdf",
+    "internationalCallingUrlTxt": "https://www.jio.com/jcms/en-in/wi-fi-calling-terms-and-conditions/",
+    "irTcUrlTxt": "https://www.jio.com/jcms/en-in/terms-conditions-international-roaming/",
+    "rechargePlansUrl": "https://www.jio.com/selfcare/recharge/{{serviceType}}/",
+    "isdViewMoreTxt": "View more",
+    "tAndC1": "Voice is truly free  no charge towards voice or the data used to make 4G voice calls.",
+    "tAndC2": "Prepaid tariffs are inclusive of all applicable taxes. Applicable taxes will be extra for all Postpaid tariffs plans.",
+    "tAndC3": "All customers are enrolled for Jio Prime membership upon subscription to any available Prepaid or Postpaid plan. The Jio Prime T&C are available at <a target='_blank' href='https://www.jio.com'>www.jio.com</a>.",
+    "tAndC4": "For prepaid subscribers one month denotes 28 days and for Postpaid subscribers it denotes one bill cycle.",
+    "tAndC5": "The subscriber must have an active prepaid/Postpaid Plan to avail the additional benefits offered under Jio Prime.",
+    "tAndC6": "All Postpaid subscribers opting for Jio Prime are also required to opt for e-bill and autopay options.",
+    "tAndC7": "This Plan is intended only for personal use of included services. RJIL reserves the right to discontinue the free Voice benefits offered as part of this Plan in case of misuse/ fraudulent use/ unauthorised telemarketing and commercial use.",
+    "tAndC8": "The voice benefits under the Plan voucher cannot be used for outgoing calls to premium numbers, IN numbers and other chargeable short codes; the subscriber will be charged applicable tariffs for the same.",
+    "tAndC9": "Voice and/or SMS benefits are not included in all plans/ISD Plans/IR packs on offer. Please check your plan benefits before opting.",
+    "tAndC10": "Unlimited SMS referred in the plan benefits will be capped at 100 free SMS per day in compliance with TRAI Regulations.",
+    "tAndC11": "Talktime mentioned in the Top-up voucher refers to monetary value which can be used for availing chargeable services in respective plans.",
+    "tAndC12": "Unutilized free benefits will be forfeited at the end of validity.",
+    "tAndC13": "RJIL reserves the right to restrict number of devices that may be connected to the user device when used as a personal hotspot and such restriction whenever applied will be communicated from time to time. At present, there is no restriction on number of devices that may be connected to the user device when used as a personal hotspot (also known as tethering).",
+    "tAndC14": "RJIL mobile services and SIMs are permitted to be used in authorised mobile devices for personal communication only. The usage of SIM card in Home Broadband devices and other similar unauthorized devices is strictly prohibited. On detection of any such prohibited usage, the service will be barred, and recharge forfeited, immediately.",
+    "tAndC15": "The data used by the consumers for Jio applications, Video calls and other content available on internet would be uniformly debited against plan data allocation.",
+    "tAndC16": "The above 4G plans can only be availed by customers possessing an LTE compatible device.",
+    "tAndC17": "Jio True 5G is truly unlimited for you and no restrictions are placed on your consumption by Jio. While you have subscribed to the most advanced wireless data technology with Jio 5G SA network that leverages advanced deployments like network slicing and many others to enhances your experience, you are also informed that actual download speeds you experience are dependent on multiple factors like your devices, radio propagation characteristics in various topologies, latency on popular websites, congestion in your slice, type of mobile applications and Operating System installed on the User Device/ handset, number of concurrent active subscribers on a particular cell of eNodeB at any given point of time and the make and model of wireless device/ CPE being used, etc. All these factors affect the latency, throughput as well as overall user experience and consumption and most of these issues are beyond the control of TSPs and may limit the data usages by a subscriber. Thus, 5G services are on best effort basis and it is not possible to commit minimum download speed for a wireless connection. Nevertheless, we assure you that from Jio’s network side we have not specified any limit or data usage cap on your 5G usage.",
+    "tAndC18": "It is not possible to commit a minimum download speed for a wireless connection, as wireless services are dependent on various external factors impacting the data download speeds. A few of these factors are constraints on network coverage in basements/ high rise/ tunnels/ indoor coverage, latency on popular websites, type of mobile applications and Operating System installed on the User Device/ handset, number of concurrent active subscribers on a particular cell of eNodeB at any given point of time and the wireless device being used. All these factors affect the latency, throughput as well as overall user experience and as most of these issues are beyond the control of TSPs. Nevertheless, we endeavour to provide best possible user experience to all our customers.",
+    "tAndC": "Terms and conditions",
+    "isdPacksMoreInfo": "ISD Packs",
+    "isdPacksMoreInfoURL": "https://myjiostatic.cdn.jio.com/jio/plan/JioFIber-ISD-Packs-21072020_1.pdf",
+    "tncMobilePrepaid": "<ul class=\"decimal termsList\" style=\"list-style-type:decimal;\"><li>Voice is always free.<li>Prepaid tariffs are inclusive of all applicable taxes.<li>All customers are enrolled for Jio Prime membership upon subscription to any available Prepaid or Postpaid plan. The Jio Prime T&C are available at <a target='_blank' href='https://www.jio.com'>www.jio.com</a>.<li>All STVs are available with all plans unless specified otherwise.<li>The subscriber must have an active prepaid Plan to avail the additional benefits offered under Jio Prime.<li>The Plans are intended only for personal use of included services. RJIL reserves the right to discontinue the free Voice benefits offered as part of Plans in case of misuse/ fraudulent use/ unauthorised telemarketing and commercial use.<li>The voice tariff under the prepaid plans voucher cannot be used for outgoing calls to premium numbers, IN numbers and other chargeable short codes; the subscriber will be charged applicable tariffs for the same.<li>Voice and/or SMS benefits are not included in all plans/ISD Plans/IR packs on offer. Please check your plan benefits before opting.<li>Unlimited SMS referred in the plan benefits will be capped at 100 free SMS per day.<li>Talktime mentioned in the Top-up voucher refers to monetary value which can be used for availing chargeable services, while the subscriber is on an active plan.<li>The prepaid recharge once processed, can neither be refunded for cash nor be transferred to any other account.<li>Unutilized free benefits will be forfeited at the end of validity.<li>RJIL reserves the right to restrict number of devices that may be connected to the user device when used as a personal hotspot and such restriction whenever applied will be communicated from time to time. At present, there is no restriction on number of devices that may be connected to the user device when used as a personal hotspot (also known as tethering).<li>RJIL mobile services and SIMs are permitted to be used in authorised mobile devices for personal communication only. The usage of SIM card in Home Broadband devices and other similar unauthorized devices is strictly prohibited. On detection of any such prohibited usage, the service will be barred, and recharge forfeited, immediately.<li>The data used by the consumers for Jio applications, Video calls and other content available on internet would be uniformly debited against plan data allocation.<li>The above 4G plans can only be availed by customers possessing an LTE compatible device. <li>Jio True 5G is truly unlimited for you and no restrictions are placed on your consumption by Jio. While you have subscribed to the most advanced wireless data technology with Jio 5G SA network that leverages advanced deployments like network slicing and many others to enhances your experience, you are also informed that actual download speeds you experience are dependent on multiple factors like your devices, radio propagation characteristics in various topologies, latency on popular websites, congestion in your slice, type of mobile applications and Operating System installed on the User Device/ handset, number of concurrent active subscribers on a particular cell of eNodeB at any given point of time and the make and model of wireless device/ CPE being used, etc. All these factors affect the latency, throughput as well as overall user experience and consumption and most of these issues are beyond the control of TSPs and may limit the data usages by a subscriber. Thus, 5G services are on best effort basis and it is not possible to commit minimum download speed for a wireless connection. Nevertheless, we assure you that from Jio’s network side we have not specified any limit or data usage cap on your 5G usage.</li><li>It is not possible to commit a minimum download speed for a wireless connection, as wireless services are dependent on various external factors impacting the data download speeds. A few of these factors are constraints on network coverage in basements/ high rise/ tunnels/ indoor coverage, latency on popular websites, type of mobile applications and Operating System installed on the User Device/ handset, number of concurrent active subscribers on a particular cell of eNodeB at any given point of time and the wireless device being used. All these factors affect the latency, throughput as well as overall user experience and as most of these issues are beyond the control of TSPs. Nevertheless, we endeavour to provide best possible user experience to all our customers.</li></ul>",
+    "tncMobilePostpaid": "<ul class=\"decimal termsList\" style=\"list-style-type:decimal;\"> <li>Voice is always free. </li><li>Applicable taxes will be extra for all Postpaid tariffs plans.</li> <li>All customers are enrolled for Jio Prime membership upon subscription to any available Prepaid or Postpaid plan. The Jio Prime T&C are available at <a target='_blank' href='https://www.jio.com'>www.jio.com</a>.</li> <li>For Postpaid subscribers one month denotes one bill cycle.</li> <li>The subscriber must have an active Postpaid Plan to avail the additional benefits offered under Jio Prime.</li> <li>All Postpaid subscribers opting for Jio Prime are also required to opt for e-bill and autopay options.</li> <li>The Plans are intended only for personal use of included services. RJIL reserves the right to discontinue the free Voice benefits offered as part of Plans in case of misuse/ fraudulent use/ unauthorised telemarketing and commercial use.</li> <li>The voice tariff under the Plan voucher cannot be used for outgoing calls to premium numbers, IN numbers and other chargeable short codes; the subscriber will be charged applicable tariffs for the same.</li> <li>Voice and/or SMS benefits are not included in all plans/ISD Plans/IR packs on offer. Please check your plan benefits before opting.</li> <li>Unlimited SMS referred in the plan benefits will be capped at 100 free SMS per day.</li> <li>Talktime mentioned in the Top-up voucher refers to monetary value which can be used for availing chargeable services, while the subscriber is on an active plan.</li> <li>Unutilized free benefits will be forfeited at the end of bill cycle, unless specified otherwise.</li> <li>RJIL reserves the right to restrict number of devices that may be connected to the user device when used as a personal hotspot and such restriction whenever applied will be communicated from time to time. At present, there is no restriction on number of devices that may be connected to the user device when used as a personal hotspot (also known as tethering).</li><li>RJIL mobile services and SIMs are permitted to be used in authorised mobile devices for personal communication only. The usage of SIM card in Home Broadband devices and other similar unauthorized devices is strictly prohibited. On detection of any such prohibited usage, the service will be barred, and recharge forfeited, immediately.</li> <li>The data used by the consumers for Jio applications, Video calls and other content available on internet would be uniformly debited against plan data allocation.</li> <li>The above 4G plans can only be availed by customers possessing an LTE compatible device.</li> <li>In Family plans, the main subscriber will be free to add new/existing postpaid Jio customers as members to their family plan at their own discretion using MyJio app.</li> <li>The prospective family plan members, onboarded as new postpaid customers will be provided 100 voice minutes and 100 MB data valid for 1 day as complimentary benefits, that can be used till the customer is actually added in the family plan by the main subscriber.</li> <li>The data provided in the family plan is part of the common data pool and will be available to all the added family members. In case any member of family plan wished to port out, the family plan sharing will be required to be dissolved and members would be required to be on individual active postpaid plans, of their choice, to process the porting.</li> <li>RJIL reserves the right to waive off security deposit at the time of onboarding basis subscriber’s postpaid history and/or credit score.</li> <li>Jio True 5G is truly unlimited for you and no restrictions are placed on your consumption by Jio. While you have subscribed to the most advanced wireless data technology with Jio 5G SA network that leverages advanced deployments like network slicing and many others to enhances your experience, you are also informed that actual download speeds you experience are dependent on multiple factors like your devices, radio propagation characteristics in various topologies, latency on popular websites, congestion in your slice, type of mobile applications and Operating System installed on the User Device/ handset, number of concurrent active subscribers on a particular cell of eNodeB at any given point of time and the make and model of wireless device/ CPE being used, etc. All these factors affect the latency, throughput as well as overall user experience and consumption and most of these issues are beyond the control of TSPs and may limit the data usages by a subscriber. Thus, 5G services are on best effort basis and it is not possible to commit minimum download speed for a wireless connection. Nevertheless, we assure you that from Jio’s network side we have not specified any limit or data usage cap on your 5G usage.</li> <li>The subscriber’s call back request shall be promptly attended and will get call from a care specialist with a single click in MyJio (except 1 AM to 6 AM)</li></ul>",
+    "tncFiberPrepaid": "<ul class=\"decimal termsList\" style=\"list-style-type:decimal;\"><li>Voice is truly free, no charge towards voice or the data used to make voice calls.<li>The tariffs are exclusive of Goods and Service Tax (GST), unless mentioned otherwise. One month denotes 30 days unless specified otherwise.<li>The Plans are intended only for personal use of included services. RJIL reserves the right to discontinue Unlimited Data benefits offered as part of the Plans in case of misuse/ fraudulent use/ unauthorised telemarketing and commercial use. RJIL believes that to provide the best possible experience for the most possible users with optimal capacity and network performance, it is necessary to encourage responsible use by consumers. To avoid abuse of Unlimited Data benefits by a few that affects the vast majority of other users, for such plans, RJIL will identify and treat any consumption by a customer beyond 3300 GB of data in a 30 day recharge cycle; as misuse of the benefits provided. Upon reaching such limit in a recharge cycle, RJIL reserves the right to withdraw the plan benefits in the form of data use for such consumer without giving any prior notice.<li>The voice benefits under the Plan voucher cannot be used for outgoing calls to premium numbers, IN numbers and other chargeable short codes; the subscriber will be charged applicable tariffs for the same.<li>Talktime mentioned in the Top-up voucher refers to monetary value which can be used for availing chargeable services, while the subscriber is on an active plan.<li>The prepaid recharge once processed, can neither be refunded for cash nor be transferred to any other account.<li>Unutilized free benefits will be forfeited at the end of validity.<li>The data used by the consumers for Jio applications, Video calls and other content available on internet would be uniformly debited against plan data allocation.<li>The Prepaid Fixed line tariff plans can only be availed by customers possessing a compatible Customer Premise Equipment.<li>The Subscribers are provided with advance recharge options in all of the plans with associated benefits and discounts. The subscribers are free to opt for any of these options or avail the monthly recharge option.<li>Data charges will be applicable for both incoming and outgoing video calls.<li>Please ensure that you have sufficient balance and refer the applicable international charges before initiating ISD calls.<li>The plan MRP has components for device lease and platform services. Please check the recharge invoice/ receipt for details.<li>One time refundable amount includes deposit for devices and advance towards installation services (Rs 1,000). Refundable only if service is discontinued within the 30 day trial period, upon return of devices in working condition.<li>Commercial use policy of 3300 GB applicable on all Truly Unlimited Plans.<li>The OTT subscription provided in eligible plans shall work in Jio STB. The long-term subscription to OTT applications is subject to continuity of recharge. In case of gap in recharges or recharge with lower denomination, the subscription can be withdrawn at the discretion of RJIL and its affiliates.</li><li>The customer can avail only one Jio STB per connection. Subsequent Jio STBs are available at market price.</li></ul>",
+    "tncFiberPostpaid": "<ul class=\"decimal termsList\" style=\"list-style-type:decimal;\"><li>Voice is truly free, no charge towards voice or the data used to make voice calls.</li><li>The tariffs are exclusive of Goods and Service Tax (GST)</li><li>For Postpaid subscribers one month denotes one bill cycle.</li><li>The Plans are intended only for personal use of included services. RJIL reserves the right to discontinue Unlimited Data benefits offered as part of the Plans in case of misuse/ fraudulent use/ unauthorised telemarketing and commercial use. RJIL believes that to provide the best possible experience for the most possible users with optimal capacity and network performance, it is necessary to encourage responsible use by consumers. To avoid abuse of Unlimited Data benefits by a few that affects the vast majority of other users, for such plans, RJIL will identify and treat any consumption by a customer beyond 3300 GB of data in a bill cycle; as misuse of the benefits provided. Upon reaching such limit in a bill cycle, RJIL reserves the right to withdraw the plan benefits in the form of data use for such consumer without giving any prior notice.</li><li>The voice benefits under the Plan voucher cannot be used for outgoing calls to premium numbers, IN numbers and other chargeable short codes; the subscriber will be charged applicable tariffs for the same.</li><li>Unutilized free benefits will be forfeited at the end of bill cycle.</li><li>The data used by the consumers for Jio applications, Video calls and other content available on internet would be uniformly debited against plan data allocation.</li><li>The Postpaid Fixed line tariff plans can only be availed by customers possessing a compatible Customer Premise Equipment.</li><li>The Subscribers are provided with advance rental options in all of the plans with associated benefits and discounts.</li><li>Advance rental once paid is not refundable on deactivation of the JioFiber connection.</li><li>Data charges will be applicable for both incoming and outgoing video calls.</li><li>Please ensure that you have sufficient credit limit and refer the applicable international charges before initiating ISD calls.</li><li>The plan Rental has components for connectivity and platform services. Please check the invoice/ receipt for details.</li><li>The OTT subscription provided in eligible plans shall work in Jio STB. The long-term subscription to OTT applications is subject to continuity of bill payments. In case of gap in payments or migration to lower denomination plan, the subscription can be withdrawn at the discretion of RJIL and its affiliates.</li><li>The customer can avail only one Jio STB per connection. Subsequent Jio STBs are available at market price.</li></ul>",
+    "planNonLoginTxt": "Plans | Non Logged In",
+    "fiberPrePaidModalOffer": "30-day Free Trial offer",
+    "fiberOfferDetail": "Plan details",
+    "fiberOfferOption1": "Option 1",
+    "fiberOfferOption2": "Option 2",
+    "fiberOfferCompDevice": "Complimentary devices",
+    "fiberOfferEnquire": "Book Now",
+    "fiberOfferPlans": [
+        {
+            "planDetails": "Monthly Rental in Rupees",
+            "options1": "Zero (for first 30 days)",
+            "options2": "Zero (for first 30 days)",
+            "planType": "text"
+        },
+        {
+            "planDetails": "One-time Refundable Amount  ",
+            "options1": "₹2500",
+            "options2": "₹1500",
+            "planType": "text"
+        },
+        {
+            "planDetails": "Speed (Up to)",
+            "options1": "150 Mbps",
+            "options2": "150 Mbps",
+            "planType": "text"
+        },
+        {
+            "planDetails": "Monthly High-speed Data (GB)",
+            "options1": "Truly unlimited",
+            "options2": "Truly unlimited",
+            "planType": "text"
+        },
+        {
+            "planDetails": "OTT App Subscriptions (Including watch on TV with Jio Set-Top Box)",
+            "options1": "Z0127.svg~Z0073.svg~Z0074.svg|+11 more",
+            "options2": "No",
+            "planType": "subscription"
+        },
+        {
+            "planDetails": "Unlimited Free Voice Across India",
+            "options1": "Yes",
+            "options2": "Yes",
+            "planType": "text"
+        }
+    ],
+    "prepaidFiberCustomPopup": "true",
+    "prepaidFiberHTMLPopup": {
+        "title": "Steps to upgrade",
+        "buttonLabel": "Upgrade now",
+        "buttonURL": "https://www.jio.com/selfcare/login/jio-fiber/",
+        "content": "<div><p>Follow the below steps to upgrade your existing plan:</p><ul> <li>Open MyJio & tap on Fiber.</li><li>Tap on 'View Plan'.</li><li>Tap on 'Upgrade Plan'.</li><li>Choose plan to upgrade.</li><li>Pay balance amount.</li></ul><p><strong>Please note:</strong> Amount adjusted 100% against your existing balance.</p></div>"
+    },
+    "planWiFiOffer": [
+        {
+            "planDetails": "WiFi ONT Modem",
+            "options1": "Yes",
+            "options2": "Yes"
+        },
+        {
+            "planDetails": "4K Set-Top Box",
+            "options1": "Yes",
+            "options2": "No"
+        }
+    ],
+    "customFaqFiberUrlLink": "",
+    "customFaqMobileUrlLink": "",
+    "selectFiber": "Multiple JioFiber accounts found. Select one to proceed.",
+    "diffcultyText": "Difficulty choosing number",
+    "findHere": "Find here",
+    "otpSubText": "The OTP has been sent to {{maskedNumber}}.",
+    "resendCode": "Resend code",
+    "verify": "Verify",
+    "verifyHeader": "Verify phone number",
+    "selectedCategory": "Annual",
+    "continueLabel": "Continue",
+    "fiberLabel": "Enter your JioFiber number",
+    "airFiberLabel": "Enter your JioAirFiber number",
+    "numberLabel": "Enter your Jio number",
+    "fiberNo": "JioFiber number",
+    "airFiberNo": "JioAirFiber number",
+    "mobileNo": "Mobile number",
+    "planIdNotApplicable": "The plan is not applicable for your number. Please select another plan to proceed.",
+    "activateInternationalRoaming": "Get set, roam",
+    "stepForActivateIR": "Know how to activate International Roaming plans.",
+    "activateIRSteps": "Steps to activate on the MyJio app.",
+    "activateJioIRSteps": "Steps to activate on the Jio.com website",
+    "myjio": "MyJio",
+    "jio.com": "Jio.com",
+    "stepDetails": "Open the push notification to complete the data plan installation. Or else tap on Settings and select Mobile Data to add a data plan.",
+    "stepDetails1": "SMS 'GETESIM<32 Digit EID><15 Digit IMEI>' to 199 from the device with an active Jio SIM. If your email ID is not updated, you'll get a reply asking to update it for reinitiating the process.",
+    "stepDetails2": "Type SIMCHG <19-digit eSIM number> and send the SMS to 199. After two hours, you will receive an update on eSIM processing.",
+    "stepDetails3": "SMS ‘1’ to 183 to request an automated call from +91 2235072222. Press '1' on the call to confirm. After that, install 'Data plan' on your device to activate eSIM following the below steps.",
+    "step1": "Step 1",
+    "step2": "Step 2",
+    "step3": "Step 3",
+    "step1MyJio": "Login to the MyJio app and select 'Settings' from the menu.",
+    "step2MyJio": "Select 'International Roaming' listed in the ‘Service settings’.",
+    "step3MyJio": "Select 'Activate' and you’ll get an SMS alert confirming activation.",
+    "step1Jio.com": "Sign in to your account and select 'Settings' from the menu.",
+    "step2Jio.com": "Select 'International Roaming' listed in the ‘Service settings’.",
+    "step3Jio.com": "Select 'Activate' and you’ll get an SMS alert confirming activation.",
+    "checkTimeUsage": "Monitor usage from anywhere",
+    "checkTimeUsageSubtitle": "Keep check on your usage in real-time through the MyJio app.",
+    "guidance": "Always here to help you",
+    "supportIR": "Reach us at <span style='color: #0a2885; font-weight: 700 !important'> <a href='tel:+917018899999'>+91 7018899999</a></span> (Toll Free) for support on International Roaming.",
+    "whatsapp": "WhatsApp chat",
+    "call": "Call us",
+    "downloadMyJioTitle": "Download the MyJio app",
+    "downloadMyJioSubtitle": "Available on Play Store and App Store for Android and Apple users respectively. ",
+    "myjioMenuTitle": "Select MyUsage in the menu",
+    "myjioMenuTitleSubtitle": "You can check usage details in real-time from the menu section of MyJio.",
+    "getDetailsTitle": "View calls, SMS and data details",
+    "getDetailsSubtitle": "Your every event would be listed and tagged as ‘Roam’ in the MyUsage list.",
+    "irHeader": "Travelling abroad?",
+    "irSubHeader": "Don't forget to explore Jio's International Roaming plans for seamless connectivity overseas.",
+    "checkPacks": "Get the best plans ever",
+    "irText": "Jio International Roaming Plans",
+    "irSubtext": "Simply recharge before travelling and start texting, calling, or posting pictures as soon as you reach your destination.",
+    "bannerHeader1": "International Roaming Wi-Fi Calling",
+    "bannerSubtext1": "Connect with family, friends, colleagues, and all those who matter in India over Wi-Fi calls from anywhere in the world.",
+    "irWifiPlansURL": "https://www.jio.com/selfcare/plans/mobility/prepaid-plans-list/?category=IR%20Wi-Fi%20Calling&categoryId=SVIgV2ktRmkgQ2FsbGluZw==",
+    "checkPlans": "Plans to go for",
+    "bannerHeader2": "In-flight connectivity",
+    "bannerSubtext2": "Now make and receive calls, send text messages, or use the internet 20,000 feet above the ground. But do check if the pack covers your airlines and the route you'll travel before buying.",
+    "viewPlans": "View plans",
+    "airlineList": "List of Partner Airlines",
+    "inFlightPlanUrl": "https://www.jio.com/selfcare/plans/mobility/prepaid-plans-list/?category=In-Flight%20Packs&categoryId=SW4tRmxpZ2h0IFBhY2tz",
+    "viewAllFaqUrl": "https://www.jio.com/help/faq?source=back&parentId=1400186885450#/",
+    "popupHeader": "List of Partner Airlines",
+    "dwldUsrGuide": "No",
+    "jdsRecharge": "Recharge",
+    "jdsBuy": "Buy",
+    "jdsFiberRecharge": "Recharge",
+    "jdsRechargeSubText": "Enter your details to find the best prepaid plans.",
+    "subscriptionText": "SUBSCRIPTIONS",
+    "notesPopupText": "Notes",
+    "planCategory": "Plan category",
+    "irCategoryName": "International Roaming",
+    "isdCategoryName": "ISD",
+    "subscriptionsText": "Subscriptions",
+    "searchText": "Search",
+    "maxCountriesSelected": "You can select upto 10 countries to activate IR Pack.",
+    "categoryH1": {
+        "mobility": {
+            "prepaid": {
+                "JioPhone": "JioPhone Recharge Plans",
+                "Disney+ Hotstar Plans": "Disney+ Hotstar Plans"
+            },
+            "postpaid": {
+                "CategoryName": "Category Content"
+            }
+        },
+        "fiber": {
+            "prepaid": {
+                "Annual": "JioFiber Annual Plan",
+                "Monthly": "JioFiber Monthly Plan"
+            },
+            "postpaid": {
+                "CategoryName": "Category Content"
+            }
+        }
+    },
+    "categoryFAQTitle": "FAQ",
+    "categoryFAQUrl": {
+        "mobility": {
+            "prepaid": {
+                "JioPhone": "https://myjiostatic.cdn.jio.com/cms/assets/manage-myjio/faqs/mobile-jiophone-plans.json",
+                "Disney+ Hotstar Plans": "https://www.jio.com/manage-myjio/faqs/mobile/hotstar-plans"
+            },
+            "postpaid": {
+                "CategoryName": "Category URL"
+            }
+        },
+        "fiber": {
+            "prepaid": {
+                "Annual": "https://myjiostatic.cdn.jio.com/cms/assets/manage-myjio/faqs/fiber-prepaid-plans.json",
+                "Monthly": "https://myjiostatic.cdn.jio.com/cms/assets/manage-myjio/faqs/fiber-prepaid-plans.json"
+            },
+            "postpaid": {
+                "CategoryName": "Category URL"
+            }
+        }
+    },
+    "categoryNotes": {
+        "mobility": {
+            "prepaid": {
+                "JioPhone": "<div style='padding-bottom: 0.5rem;'><h2 style='font-size: 32px;'>JioPhone plans packed with priceless experiences</h2></div><div><div style='padding-bottom: 0.5rem;'>Here’s some good news for JioPhone users. The special range of JioPhone prepaid plans are now packed with unlimited digital delights. Yes, you read that right! Even on the most basic JioPhone recharge plans, you get unlimited data, FREE calls and SMS, and yes, uninterrupted high-speed connectivity.</div><div style='padding-bottom: 0.5rem;'> With that, you can browse internet at 4G speed and at your fingertips, enjoy a world of digital experiences. You can also make calls or send text messages to your loved ones without worrying about talk time.</div><div> Excited? Start exploring the exciting array of JioPhone prepaid plans here. Starting as low as ₹75, the all-new JioPhone 4G plans truly promise digital freedom for all!</div></div>",
+                "Disney+ Hotstar Plans": "<div style='padding-bottom: 0.5rem;'><h4>Unlimited mobile data plans just got better with Disney+ Hotstar</h4></div><div style='padding-bottom: 0.5rem;'>Loved the unlimited internet data experience? Now make the most of it. Stream blockbuster movies, binge-watch trending web series or even catch your favourite TV shows live on your phone. All thanks to your unlimited data plans that now comes with the complimentary Disney+ Hotstar subscription.</div><div style='padding-bottom: 0.5rem;'>Can’t wait to get started? Simply explore all the recharge plans with Disney+ Hotstar subscriptions, choose the one that you feel is right for you, and get set for non-stop entertainment anytime, anywhere.</div><div>That's not all! You continue to enjoy your FREE calls and SMS and yes, uninterrupted 4G connectivity round the clock and on the go with a Jio recharge plan with Disney+ Hotstar subscription.</div></div>",
+                "JioBharat Phone": "<div style='padding-bottom: 0.5rem;'><b>Note</b> - The new Jio customers opting for a new JioBharat device can also avail a first recharge of Rs. 21, providing 0.5 GB data per day and there after unlimited data at 64 Kbps, unlimited national voice calls and 15 national SMS in home and national roaming valid for 4 days. This recharge is not available to existing customers.</div>",
+                "4G Feature Phone Plan": "<div style='padding-bottom: 0.5rem;'><b>Note</b> - The 4G feature phone are the devices with physical keypad, that are compatible with 4G LTE-VoLTE services offered by Jio</div>"
+            },
+            "postpaid": {
+                "CategoryName": "Category Content"
+            }
+        },
+        "fiber": {
+            "prepaid": {
+                "Annual": "<div style='padding-bottom: 0.5rem;'><h2 style='font-size: 32px;'>JioFiber Yearly Plans: Unlimited internet, zero hassle</h2></div><div style='padding-bottom: 0.5rem;'>Tired of recharging your JioFiber connection every month? No worries, we have got you covered. We have rolled out a range of JioFiber yearly plans, including convenient yearly Wi-Fi plans, to relieve you of this monthly stress.</div><div style='padding-bottom: 0.5rem;'>All you have to do is recharge once a year with any of the JioFiber prepaid annual plans and enjoy unlimited benefits all year long. With unlimited benefits, we mean unlimited high-speed internet, non-stop entertainment and free video calls to anywhere in the world. Yes, your JioFiber one-year plans also align perfectly with popular Wi-Fi plans for 1 year, giving you both value and complimentary OTT subscriptions.</div><div>Another reason why most JioFiber users go for a JioFiber prepaid plan is that they do not have to worry about price hikes in the middle of the year. Recharge once and see you next year, while you continue with your ultimate digital life. Many users also appreciate that these long-term options work well for those searching for a 1-year Wi-Fi plan, comparing Wi-Fi 1-year plan prices, or simply exploring broadband yearly plans for uninterrupted connectivity.</div>",
+                "Monthly": "<div style='padding-bottom: 0.5rem;'><h2 style='font-size: 32px;'>JioFiber: Your gateway to high-speed broadband and unlimited entertainment</h2></div><div style='padding-bottom: 0.5rem;'>JioFiber is not just a high-speed internet service that any Wi-Fi or broadband connection provides. It is your source of fast, reliable Wi-Fi internet designed for the ultimate connected living experience and above all, on-demand entertainment takes centre stage.</div><div style='padding-bottom: 0.5rem;'>Once you activate your OTT subscriptions on your set-top box, you can watch all your OTT content on any device, whether on your TV or on your phone, with the same seamless experience.</div><div style='padding-bottom: 0.5rem;'>Simply recharge your JioFiber with any 1-month Wi-Fi plan and get FREE subscriptions to top OTT platforms like Disney+ Hotstar, Prime Video, Sony LIV, Zee5, and more.</div><div>What’s more, you also enjoy 30 days of seamless connectivity with unlimited internet, calls, SMS, and uninterrupted data through JioFiber’s unlimited internet plans, giving you truly effortless, always-on broadband.</div>"
+            },
+            "postpaid": {
+                "CategoryName": "Category Content"
+            }
+        }
+    },
+    "headerName": [
+        {
+            "name": "airlines",
+            "value": "Partner Airlines"
+        },
+        {
+            "name": "airports",
+            "value": "Airports Served"
+        },
+        {
+            "name": "services",
+            "value": "Services Enabled"
+        }
+    ],
+    "tableContent": [
+        {
+            "airlines": "Aer Lingus",
+            "airports": "Scheduled transatlantic routes between Ireland and Orlando, Chicago, Boston, San Francisco, Washington DC, Newark, Los Angeles, Miami, Seattle, New York and Toronto.",
+            "services": "Data and SMS"
+        },
+        {
+            "airlines": "Air Serbia",
+            "airports": "AeroMobile services are available on flights from Air Serbia’s Belgrade hub to New York.",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Alitalia",
+            "airports": "New Delhi AeroMobile services are available on international flights, to destinations including New York, Miami and South America from Alitalia’s hub airports Milan and Rome",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Asiana Airlines",
+            "airports": "Asiana Airlines’ in-flight mobile phone network is available on flights from its Seoul hub to China, Japan, Philippines, Singapore and the United States.",
+            "services": "SMS and Voice, No Data"
+        },
+        {
+            "airlines": "Biman Bangladesh Airlines",
+            "airports": "New Delhi, West Bengal AeroMobile services on selected flights to global destinations from its Dhaka hub",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Cathay Pacific",
+            "airports": "Connected flights will depart from Cathay Pacific’s Hong Kong hub to destinations including Bangkok, Singapore, Osaka and other long-haul destinations",
+            "services": "Data and SMS"
+        },
+        {
+            "airlines": "Egypt Air",
+            "airports": "New Delhi EgyptAir offer AeroMobile services on selected flights to Europe, USA, Canada, South Africa and Asia",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Emirates",
+            "airports": "New Delhi, Bangalore, Chennai, Mumbai and more AeroMobile is available on over 300 flights every day, to and from Dubai",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Etihad Airways",
+            "airports": "New Delhi, Bangalore, Chennai, Mumbai and more AeroMobile services are available on flights to and from Abu Dhabi. The services are subject to airline scheduling, and cannot be guaranteed, please check onboard announcements for connectivity options on your flight",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Euro wings",
+            "airports": "Connected flights will depart from EuroWing’s German hub in Cologne, travelling to destinations including Cuba, Phuket, Dubai and Barbados",
+            "services": "All Services"
+        },
+        {
+            "airlines": "EVA Air",
+            "airports": "AeroMobile services are available on flights to and from Taipei, New York, Los Angeles and Vietnam",
+            "services": "Data and SMS"
+        },
+        {
+            "airlines": "Kuwait Airways",
+            "airports": "New Delhi, Mumbai The service is available on flights from Kuwait International Airport to various long-haul destinations",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Malaysia Airlines",
+            "airports": "Mumbai Malaysia Airlines operate its connected A350 aircraft on flights to and from London Heathrow, Japan (Narita International Airport) and Hong Kong from their hub in Kuala Lumpur",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Malindo Air",
+            "airports": "New Delhi, Bangalore, Chennai, Mumbai and more AeroMobile services are available on flights to and from Malaysia, Indonesia, Thailand, India, Nepal and Bangladesh.",
+            "services": "All Services"
+        },
+        {
+            "airlines": "SAS Scandinavian Airlines",
+            "airports": "SAS operates connectivity services on domestic Scandinavian routes and long haul flights to the USA, Hong Kong, China and Japan",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Singapore Airlines",
+            "airports": "New Delhi, Mumbai AeroMobile services are available on routes to and from Singapore including London Heathrow, Hong Kong, Australia and Tokyo",
+            "services": "Data and SMS"
+        },
+        {
+            "airlines": "SWISS",
+            "airports": "Swiss operates connectivity services on domestic Scandinavian routes and long haul flights to the USA, Hong Kong, China and Japan",
+            "services": "All Services"
+        },
+        {
+            "airlines": "TAP Air Portugal",
+            "airports": "Scheduled routes to South and Central America including; Brazil, El Salvador and Mexico",
+            "services": "Data and SMS"
+        },
+        {
+            "airlines": "Turkish Airlines",
+            "airports": "New Delhi, Mumbai, Chennai The service is available on flights from Turkish Airlines Istanbul hub to various long-haul destinations",
+            "services": "Data and SMS"
+        },
+        {
+            "airlines": "Uzbekistan Airways",
+            "airports": "Uzbekistan Airways offer AeroMobile services on selected flights to destinations including Europe, Asia and USA",
+            "services": "All Services"
+        },
+        {
+            "airlines": "Virgin Atlantic",
+            "airports": "New Delhi The service is available on selected flights from Manchester and London Heathrow",
+            "services": "All Services"
+        }
+    ],
+    "cards": [
+        {
+            "image": "IcPlaylistSuccessful",
+            "title": "Unlimited packs with one-click activation",
+            "background": "#9eb5fa33",
+            "color": "#0F3CC9"
+        },
+        {
+            "image": "IcAnalyticsPieChartTwo",
+            "title": "Track your usage in real-time on MyJio",
+            "background": "#E8E8FC",
+            "color": "#000093"
+        },
+        {
+            "image": "IcDocumentViewer",
+            "title": "Works in-flight and on foreign shores",
+            "background": "#D9008D0D",
+            "color": "#D9008D"
+        },
+        {
+            "image": "IcTariffChecking",
+            "title": "Lowest PayGo rates across the world",
+            "background": "#E7EBF8",
+            "color": "#0A2885"
+        }
+    ],
+    "carouselListMyJio": [
+        {
+            "imgSrc": "MyJio 1.png",
+            "stepNo": "step1",
+            "stepNoTitle": "step1MyJio"
+        },
+        {
+            "imgSrc": "MyJio 2.png",
+            "stepNo": "step2",
+            "stepNoTitle": "step2MyJio"
+        },
+        {
+            "imgSrc": "MyJio 3.png",
+            "stepNo": "step3",
+            "stepNoTitle": "step3MyJio"
+        }
+    ],
+    "carouselListJio": [
+        {
+            "imgSrc": "Jio.com 1.png",
+            "stepNo": "step1",
+            "stepNoTitle": "step1Jio.com"
+        },
+        {
+            "imgSrc": "Jio.com 2.png",
+            "stepNo": "step2",
+            "stepNoTitle": "step2Jio.com"
+        },
+        {
+            "imgSrc": "Jio.com 3.png",
+            "stepNo": "step3",
+            "stepNoTitle": "step3Jio.com"
+        }
+    ],
+    "planDetails": [
+        {
+            "stepNum": "STEP 1",
+            "title": "downloadMyJioTitle",
+            "subtitle": "downloadMyJioSubtitle"
+        },
+        {
+            "stepNum": "STEP 2",
+            "title": "myjioMenuTitle",
+            "subtitle": "myjioMenuTitleSubtitle"
+        },
+        {
+            "stepNum": "STEP 3",
+            "title": "getDetailsTitle",
+            "subtitle": "getDetailsSubtitle"
+        }
+    ],
+    "upgradebenefits": "Upgrade your digital benefits",
+    "onePlanBenefits": "One plan, many benefits",
+    "planIndia": "Here're the plans India prefers",
+    "faqHeadingText": "FAQ",
+    "recharge": {
+        "changePlanHeader": "Recharging for",
+        "pleaseNote": "Please Note",
+        "wishToContinue": "Do you wish to continue?",
+        "changePlanSubheader": [
+            "1. This pack will only work if your handset supports Wi-Fi Calling. ",
+            "2. This pack can be used to make outgoing calls to India and receive incoming calls.",
+            "3. Local outgoing calls and calls to other countries (except India) are NOT allowed in this pack."
+        ]
+    },
+    "faqHeadingTextJiophone": "FAQ on Jio Mobile Phone Recharge",
+    "mobilePrepaidFAQ": [
+        {
+            "faqTitle": "What is the ₹319 Prepaid plan from Jio?",
+            "faqSubText": "<div>The ₹319 is a one-of-a-kind, ‘calendar-month validity’ plan from Jio. It means that irrespective of the number of days in a month, this plan remains valid from the date of recharge (D) in the first month to the date previous to your recharge date (D-1) in the next month.</div> <div> </div> <div>For e.g., if a Jio user recharges on 5<sup>th</sup> March, the next recharge will be due on 5<sup>th</sup> April. Hence, you will get to recharge on 5th of every month.</div> <div> </div> <div>Prepaid users will get the convenience of a postpaid plan construct and will not need to remember their plan expiry every month.</div> <div> </div> <div> <table border='1'> <tbody align='center'> <tr> <td><strong>First recharge date</strong></td> <td><strong>Next recharge date</strong></td> <td><strong>Next recharge date</strong></td> <td><strong>Next recharge date</strong></td> </tr> <tr> <td>5<sup>th</sup> March</td> <td>5<sup>th</sup> April</td> <td>5<sup>th</sup> May</td> <td>5<sup>th</sup> June....</td> </tr> </tbody> </table> </div>"
+        },
+        {
+            "faqTitle": "How do I check my data balance for MyJio number using MyJio App?",
+            "faqSubText": "<div><p>To check your high-speed data balance using MyJio application :</p> <p>1) Open MyJio App and login using OTP (One Time Password).</p> <p>2) Your high-speed data balance will be displayed along with validity on the home page under My Account section.</p> <p>3) You can also view your active and upcoming plan details and validity, by tapping on 'View Details'</p> </div>"
+        },
+        {
+            "faqTitle": "How to change my existing Jio SIM to eSIM?",
+            "faqSubText": "<div> <div>Activation of eSIM from self-care process through SMS is very easy and can be done at your convenience from home anytime. Please choose from below given smart devices to understand the complete activation process.</div>   <div><b>eSIM activation steps in English</b></div> <div><a aria-label='iPhone english pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Apple-iPhones.pdf'>iPhone</a></div> <div><a aria-label='Google english pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Google-Phones.pdf'>Google</a></div> <div><a aria-label='Samsung english pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Samsung-Phones.pdf'>Samsung</a></div> <div><a aria-label='Motorola english pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Motorola-Phones.pdf'>Motorola</a></div>   <div><b>eSIM activation steps in Hindi (eSIM एक्टिवेशन स्टेप्स हिंदी में)</b></div> <div><a aria-label='iPhone hindi pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Apple-iPhones-hindi.pdf'>iPhone</a></div> <div><a aria-label='Google hindi pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Google-Phones-hindi.pdf'>Google</a></div> <div><a aria-label='Samsung hindi pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Samsung-Phones-hindi.pdf'>Samsung</a></div> <div><a aria-label='Motorola hindi pdf link' href='https://myjiostatic.cdn.jio.com/jio/phone/Motorola-Phones-hindi.pdf'>Motorola</a></div>   <div>Alternatively, you can also visit the nearest Jio store with your proof of identity and your eSIM enabled device and our store support team will be glad to assist you in activating eSIM. Click <a aria-label='Jio store locator link' href='https://www.jio.com/selfcare/locate-us/'>here</a> to locate the nearest store.</div> </div>"
+        },
+        {
+            "faqTitle": "I want to port in my number to Jio. What should I do? ",
+            "faqSubText": "<div> <style> .support-video-wrapper a { color: #000093; } </style> <ul style='list-style: disc!important;'> <li>To port in, SMS PORT <10-digit mobile number> to 1900 from your existing number which needs to be ported to Jio</li> <li>You will get an SMS that will contain the UPC code and its expiry date</li> <li>Walk in to nearest Jio Store or Jio Retailer with the UPC (Unique porting code)</li> <li>Carry your original Aadhaar card or original Proof of Address(POA) / Proof of Identity(POI) documents to place MNP request</li> </ul> <div>Note:<br> - Clear all your pending dues with current operator (if you have a post-paid mobile connection)<br> - As per government regulations; if you are porting-in within same telecom circle, the number will be activated within 3 working days after successful validation. For porting-in to other telecom circle, it will take upto 5 working days. Your services will not be interrupted in the intervening period.<br> - Port in requests from Jammu & Kashmir, Assam & North East customers will be processed within 15 working days. Your services will not be interrupted in the intervening period. For New Jio SIM <a aria-label='New Jio SIM link' href='https://www.jio.com/get-jio-sim'>Click here</a>.</div> </div>"
+        }
+    ],
+    "mobilePostpaidFAQ": [
+        {
+            "faqTitle": "What is JioPlus?",
+            "faqSubText": "<div><ul style='list-style:disc!important'><li>JioPlus is the all new Postpaid plans providing the best Postpaid service experience for up to 4 new connections per user.</li><li>Features and benefits of JioPlus</li><li><strong>More Value</strong><ul style='list-style:circle!important'><li>Starting at ₹ 449 per month</li><li>Additional 3 add-on connections @ ₹ 150 per SIM</li><li>Total monthly charge of only ₹ 899 for a family of 4 (₹ 449 + ₹ 150 * 3)</li><li>Effective monthly charge of ₹ 225 per SIM</li></ul></li><li><strong>More Data</strong><ul style='list-style:circle!important'><li>Share data with your entire family</li><li>No daily data limits</li><li><strong>Truly unlimited free 5G Data</strong> with Jio True 5G Welcome Offer</li></ul></li><li><strong>More Benefits: Choice number / Premium content / International Roaming</strong><ul style='list-style:circle!important'><li>Mobile number of your choice</li><li>Premium Applications like Netflix, <a aria-label='Amazon Prime Video link' href='https://www.jio.com/jcms/airfiber/ott/prime/' title='Amazon Prime Video'>Amazon Prime Video</a>, JioTV and JioCinema</li><li>First-ever in-flight connectivity while traveling abroad</li><li>India calling at ₹ 1 per minute with WiFi calling on international roaming</li><li>One international roaming plan for 129 countries</li></ul></li><li><strong>More Privilege: No Security Deposit required for</strong><ul style='list-style:circle!important'><li>Existing mobile postpaid users of other operators</li><li>Credit card users of Axis Bank, HDFC Bank and SBI Card</li></ul></li><li><strong>More Care</strong><ul style='list-style:circle!important'><li>Priority call-back service by care-specialist on single-click</li></ul></li><li><strong>More Convenience</strong><ul style='list-style:circle!important'><li>Move your existing number to Jio without any downtime</li><li>Missed call on 70 000-70 000 for free home delivery &amp; activation</li></ul></li></ul></div>"
+        },
+        {
+            "faqTitle": "I am an existing Jio Prepaid customer, can I get JioPlus plans on the same number?",
+            "faqSubText": "<div> <div style='color: #58585b;'> <div>Yes, you can migrate your prepaid number to new Jio Plus postpaid plans yourself. Follow the below simple steps for hassle free migration.</div> <ol style='list-style:lower-alpha!important;'> <li>Open MyJio App and click on Prepaid to Postpaid migration banner.</li> <li>You will get an OTP on the registered mobile number</li> <li>Enter the OTP and you will see new postpaid plans</li> <li>Select the Jio Plus postpaid plan and proceed.</li> </ol> </div> </div>"
+        },
+        {
+            "faqTitle": "I am an existing Jio Postpaid customer. Can I recharge with new JioPlus plans?",
+            "faqSubText": "<div><p>Yes, you can simply change your plan by visiting the MyJio app’s plan change section.</p></div>"
+        },
+        {
+            "faqTitle": "Which segments/groups of people can get security deposit waiver?",
+            "faqSubText": "<div> <style> .support-video-wrapper a { color: #000093; } </style> <ul style='list-style: disc!important;'> <li>Existing non-Jio Postpaid users</li> <li>Credit Cards customers</li><li>Good credit score</li> </ul> </div>"
+        }
+    ],
+    "fiberPrepaidFAQ": [
+        {
+            "faqTitle": "How to apply for a JioFiber connection? ",
+            "faqSubText": "<div class=\"h5-05 image-text-wrapper-details\"> <div>To get started with JioFiber, simply click on the registration link and complete a quick form.</div> <div>Visit <a aria-label='Register JioFiber opens in a new tab' href=\"https://www.jio.com/selfcare/interest/airfiber/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.jio.com/selfcare/interest/airfiber/</a> and follow the steps below:</div> <div style=\"overflow-x:auto;\"> <ol style=\"list-style:decimal;\"> <li>Enter your Name and Mobile Number, then click <strong>'Generate OTP'</strong>.</li> <li>Enter the OTP received on your phone and select <strong>'Verify OTP'</strong>.</li> <li>Please fill in the address where you would like the connection to be installed.</li> <li>Click <strong>'Submit'</strong>, and a Jio representative will get in touch for installation.</li> </ol> </div> <div>Once your Wi-Fi connection is active, you can explore Wi-Fi recharge plans based on your usage needs.</div> <div>There are also unlimited Wi-Fi plans for home if you require continuous high-speed data.</div> <div>If you are unsure what to choose, Jio offers multiple options, allowing you to select the best plan for Wi-Fi based on speed, streaming, and device load.</div> </div>"
+        },
+        {
+            "faqTitle": "How can I track the status of my Service Request? ",
+            "faqSubText": "<div><div>The MyJio app and Jio.com give you handy ways to track the status of a Service Requests you have raised.<br> Using MyJio app: <ul style='list-style:decimal!important;'> <li>Sign In to <a aria-label='Myjio link' href='https://www.jio.com/en-in/apps/my-jio'target='_Self'>MyJio app</a></li> <li>Tap on menu tab and select 'Jio Care' option</li> <li>Tap on Track Request, the list of all your Service Requests and their status will be available</li> </ul> Using Jio.com: <ul style='list-style:decimal!important;'> <li><a 'Login link Jio' href='https://www.jio.com/selfcare/login/' target='_self'>Login</a> with OTP.</li> <li>Select the 'Service Request' option from profile dropdown.</li> <li>The list of all your Service Requests and their status will be available.</li> </ul> </div> </div>"
+        },
+        {
+            "faqTitle": "How long will it take to activate my JioFiber connection?",
+            "faqSubText": "<div class=\"h5-05 image-text-wrapper-details\"> <div>Your JioFiber installation and activation are completed in approximately 2 hours from the time the installation engineer visits your home.</div> <div>Once your documents are verified, you will receive an SMS from Jio confirming installation. After your JioFiber plan is activated, you unlock unlimited internet plans that let you stream, browse, and work without limits.</div> <div style=\"overflow-x:auto;\"> <div>To activate Amazon Prime with your JioFiber connection:</div> <ul style=\"list-style:disc;\"> <li>You receive an SMS from Jio with a link to download the MyJio app.</li> <li>You install the MyJio app and tap <strong>Activate Now</strong> on the Amazon Prime banner on the homepage.</li> <li>You log in to Amazon using the link with your existing account or by creating a new one. Your Amazon Prime membership is activated instantly.</li> <li>You use the same credentials to log in to Amazon Prime Video on your JioFiber Set-top Box and start watching movies and shows.</li> </ul> </div> <div>To track your installation or activation progress, check your order status <a aria-label='Track order link opens in a new tab' href=\"https://www.jio.com/selfcare/track-order\" target=\"_blank\" rel=\"noopener noreferrer\">here</a>.</div> </div>"
+        },
+        {
+            "faqTitle": "What is the process of activating Amazon Prime membership after opting for JioFiber Plans?",
+            "faqSubText": "<div style=\"color: #58585b;\"> <div>Once you recharge your JioFiber connection to activate a plan, you can follow these simple steps to activate your Amazon Prime membership:</div> <div> <ul style=\"list-style:lower-alpha!important;\"> <li>After your plan activation, you will receive an SMS from Jio with the message and link details to download the MyJio app.</li> <li>You need to install the MyJio app on your mobile device and tap on <strong>‘Activate Now’</strong> on the Amazon Prime banner available on the app homepage.</li> <li>Log in to Amazon using the link provided to activate your Amazon Prime membership with your existing Amazon account, or create a new Amazon account if required. Your Amazon Prime membership will be activated instantly.</li> <li>You can then use the same credentials to log in to Amazon Prime Video on your JioFiber Set-top Box and start enjoying the latest content with your internet plans for home.</li> </ul> </div> </div>"
+        },
+        {
+            "faqTitle": "How do I transfer my connection from one location to another in case I am relocating? ",
+            "faqSubText": "<div style='color: #58585b;'><strong>Moving to your new home?</strong><div>You can now transfer your JioFiber connection by submitting a request online through MyJio App or through our <a aria-label='JioFiber website' href='https://www.jio.com/fiber'>www.jio.com/fiber</a>. Follow the steps mentioned below to check JioFiber service availability at your new location and place the request.</div><div>Use any of our convenient channels to raise a relocation request.</div></div><br><div class='text-heading-container' id='general-terms-conditions'><div><strong>Through MyJio App</strong></div><ul style='list-style: number;!important;'><li>Log in to MyJio App with your JioFiber Account.</li><li>Tap on Menu and select 'Profile & Settings'.</li><li>Tap on 'Relocate JioFiber' under “Service Settings”</li><li>To check availability, enter your Address and tap on 'Proceed'. You can enter your address either manually or automatically by tapping “Use my Current Location”</li><li>If Services are available at New Location, you will be prompted to Upload the required documents. Upload your documents (Proof of Identity & Proof of Address) and select the preferred time for installation and then submit your Relocation Request.</li></ul></div><div class='text-heading-container' id='general-terms-conditions'><div><strong>Through our website <a aria-label='Jio Website' href='https://www.jio.com'>www.jio.com</a></strong></div><ul style='list-style: number;!important;'><li>Visit <a 'Jiofiber website' href='https://www.jio.com/fiber'>www.jio.com/fiber</a> and select “Sign In”</li><li>Go to JioFiber & log in using OTP.</li><li>Click on “Settings” icon on top right corner.</li><li>Select 'Others' & click on 'Relocate JioFiber'</li><li>To check availability, enter your Address and tap on “Proceed”. You can enter your address either manually or automatically by tapping “Use my Current Location”</li><li>If Services are available at New Location, you will be promoted to Upload the required documents. Upload your documents (Proof of Identity & Proof of Address) and select preferred time for installation and then submit your Relocation Request.</li></ul></div><div><strong>Please Note </strong>- On successful validation of your documents, our engineer will visit your new location at your preferred time. We request you carry your existing JioFiber devices and accessories and hand them over to our service engineer for completing installation at your new address. To track relocation requests click on <a aria-label='Jio trackorder page' href='https://www.jio.com/selfcare/track-orders/auth'>https://www.jio.com/selfcare/track-orders/auth</a></div><br><div class='text-heading-container' id='general-terms-conditions'><div><strong>Important Points to Remember while uploading Documents for Relocation</strong></div><ul style='list-style: number;!important;'><li>Clear Images to be uploaded with both back & front page of the document.</li><li>Document format should be PDF and file size should be lesser than 2 MB</li><li>The file should not be password protected</li><li>The name on Document (Proof Of Identity/Proof Of Address) should be the same as the name of the JioFiber account holder.</li></ul></div>"
+        }
+    ],
+    "fiberPostpaidFAQ": [
+        {
+            "faqTitle": "What is the NEW Entertainment Bonanza offer with JioFiber Postpaid? ",
+            "faqSubText": "<div class='h5-05 image-text-wrapper-details'> <div>The new JioFiber Set-top Box (STB) takes you to a world of entertainment and reliable high-speed internet at the most affordable prices.</div> <div>The highlight of the offer is:</div> <div style='overflow-x:auto;'> <ul style='list-style:upper-alpha!important;'> <li>Provides a Jio Set Top Box device (STB worth ₹6,000) + Jio Dual Band Router (ONT worth ₹4000) at ZERO ENTRY cost.<br> WHICH MEANS:<br> SECURITY DEPOSIT = ₹0<br> INSTALLATION CHARGE = ₹0<br> ACTIVATION FEES = ₹0<br> Hence, you get devices worth ₹ 10,000/- (Internet Box & STB) without any payment.</li> <li>With monthly plans starting ₹ 599/- per month.</li> </ul> <table border='1'> <tbody> <tr> <td><strong>Sl. No</strong></td> <td><strong>Monthly Rent</strong></td> <td><strong>Plan Benefits</strong></td> <td><strong>Advance Payment Options</strong></td> </tr> <tr> <td>1</td> <td>*399 + GST</td> <td>Unlimited Data @30 Mbps</td> <td>6M & 12M</td> </tr> <tr> <td>2</td> <td>599 + GST</td> <td>Unlimited Data @30 Mbps & 12 OTT Apps</td> <td>6M & 12M</td> </tr> <tr> <td>3</td> <td>*699 + GST</td> <td>Unlimited Data @100 Mbps</td> <td>3M, 6M & 12M</td> </tr> <tr> <td>4</td> <td>888 + GST</td> <td>Unlimited Data @100 Mbps & 16 OTT Apps</td> <td>3M, 6M & 13M</td> </tr> <tr> <td>5</td> <td>899 + GST</td> <td>Unlimited Data @100 Mbps & 12 OTT Apps</td> <td>3M, 6M & 12M</td> </tr> <tr> <td>6</td> <td>999 + GST</td> <td>Unlimited Data @150 Mbps & 13 OTT Apps</td> <td>3M, 6M & 12M</td> </tr> <tr> <td>7</td> <td>1199 + GST</td> <td>Unlimited Data @100 Mbps & 16 OTT Apps</td> <td>3M, 6M & 12M</td> </tr> <tr> <td>8</td> <td>1499 + GST</td> <td>Unlimited Data @300 Mbps & 16 OTT Apps</td> <td>3M, 6M & 12M</td> </tr> <tr> <td>9</td> <td>2499 + GST</td> <td>Unlimited Data @500 Mbps & 16 OTT Apps</td> <td>3M, 6M & 12M</td> </tr> <tr> <td>10</td> <td>3999 + GST</td> <td>Unlimited Data @1 Gbps & 16 OTT Apps</td> <td>3M, 6M & 12M</td> </tr> <tr> <td>11</td> <td>8499 + GST</td> <td>6600 GB Data @1 Gbps & 16 OTT Apps</td> <td>3M, 6M & 12M</td> </tr> </tbody> </table> </div> <div>* Free STB/OTT is not available with internet-only plans.</div></div>"
+        },
+        {
+            "faqTitle": "How can I track the status of my Service Request? ",
+            "faqSubText": "<div><div>The MyJio app and Jio.com give you handy ways to track the status of a Service Requests you have raised.<br> Using MyJio app: <ul style='list-style:decimal!important;'> <li>Sign In to <a aria-label='Myjio App page' href='https://www.jio.com/en-in/apps/my-jio'target='_Self'>MyJio app</a></li> <li>Tap on menu tab and select 'Jio Care' option</li> <li>Tap on Track Request, the list of all your Service Requests and their status will be available</li> </ul> Using Jio.com: <ul style='list-style:decimal!important;'> <li><a aria-label='login jio dashboard link' href='https://www.jio.com/selfcare/login/' target='_self'>Login</a> with OTP</li> <li>Select the 'Service Request' option from profile dropdown</li> <li>The list of all your Service Requests and their status will be available</li> </ul> </div> </div>"
+        },
+        {
+            "faqTitle": "How long will it take to activate my JioFiber connection?",
+            "faqSubText": "<div>Once the documents provided by you are verified by us, you will receive an sms from us for confirmation of installation appointment. The time taken for completing the installation & activation of JioFiber is approximately 2 hours from the time the installation engineer visits your home. Click <a aria-label='Track Jio order link' href='https://www.jio.com/selfcare/track-orders/'>here</a> to track order status</div>"
+        },
+        {
+            "faqTitle": "What is the process of activating Amazon Prime membership after opting with eligible JioFiber Plans?",
+            "faqSubText": "<div style='color: #58585b;'><div>Once a JioFiber customer makes a recharge for a new activation in eligible plan, he/she can follow these three simple steps to activate <a href='https://www.jio.com/jcms/airfiber/ott/prime/' aria-label='Amazon Prime Video membership link' title='Amazon Prime Video membership'>Amazon Prime Video membership</a>:</div><div><ul style='list-style:lower-alpha!important;''><li>On plan activation, customer will get an SMS from Jio with message/link details that leads to download of MyJio app</li><li>Customer will be required to Install MyJio app on his/her Mobile and click on the “Activate Now” on Amazon Prime banner on the app homepage.</li><li>Login to Amazon through the link provided to activate Amazon Prime membership with an existing Amazon account or by creating a new Amazon account and Amazon Prime membership will be instantly activated.</li><li>Use the same credentials to log-in to Amazon Prime Video on the JioFiber Set Top Box to enjoy watching the latest content.</li></ul></div></div>"
+        },
+        {
+            "faqTitle": "How do I transfer my connection from one location to another incase I am relocating? ",
+            "faqSubText": "<div style='color: #58585b;'><strong>Moving to your new home?</strong><div>You can now transfer your JioFiber connection by submitting request online through MyJio App or through our website <a aria=label='JioFiber link' href='https://www.jio.com/fiber'>www.jio.com/fiber</a>. Follow steps mentioned below to check JioFiber service availability at your New Location and to place the request.</div><div>Use any of our convenient channels to raise a relocation request</div></div><br><div class='text-heading-container' id='general-terms-conditions'><div><strong>Through MyJio App</strong></div><ul style='list-style: number;!important;'><li>Login to MyJio App with your JioFiber Account</li><li>Tap on Menu and select “Profile & Settings”</li><li>Tap on “Relocate JioFiber” under “Service Settings”</li><li>To check availability, enter your Address and tap on “Proceed”. You can enter your address either manually or automatically by tapping “Use my Current Location”</li><li>If Services are available at New Location, you will be prompted to Upload the required documents. Upload your documents (Proof of Identity & Proof of Address) and select preferred time for installation and then submit your Relocation Request.</li></ul></div><div class='text-heading-container' id='general-terms-conditions'><div><strong>Through our website <a aria=label='Jio Website link' href='https://www.jio.com'>www.jio.com</a></strong></div><ul style='list-style: number;!important;'><li>Visit <a aria-label='JioFiber website'  href='https://www.jio.com/fiber'>www.jio.com/fiber</a> and select “Sign In”</li><li>Select JioFiber & login using OTP</li><li>Click on “Settings” icon on top right corner.</li><li>Select “Others” & click on “Relocate JioFiber”</li><li>To check availability, enter your Address and tap on “Proceed”. You can enter your address either manually or automatically by tapping “Use my Current Location”</li><li>If Services are available at New Location, you will be promoted to Upload the required documents. Upload your documents (Proof of Identity & Proof of Address) and select preferred time for installation and then submit your Relocation Request.</li></ul></div><div><strong>Please Note </strong>- On successful validation of your documents, our engineer will visit your new location at your preferred time. We request you to carry your existing JioFiber devices and accessories and hand them over to our service engineer for completing installation at your new address. To track Relocation Request click <a aria-label='Jio Track order link' href='https://www.jio.com/selfcare/track-orders/auth'>https://www.jio.com/selfcare/track-orders/auth</a></div><br><div class='text-heading-container' id='general-terms-conditions'><div><strong>Important Points to Remember while uploading Documents for Relocation</strong></div><ul style='list-style: number;!important;'><li>Clear Images to be uploaded with both back & front page of the document.</li><li>Document format should be PDF and file size should be lesser than 2 MB</li><li>The file should not be password protected</li><li>The name on Document (Proof Of Identity/Proof Of Address) should be the same as the name of the JioFiber account holder</li></ul></div>"
+        }
+    ],
+    "prepaidHeaderTxt": "Enjoy unlimited calls, SMS services and high-speed internet with our best prepaid plans",
+    "prepaidSubHeadingTxt1": "Refuel your digital life with Jio’s prepaid plans and experience uninterrupted connectivity no matter where you are. Jio offers the best prepaid mobile recharge plans that suit your budget and requirements. Just recharge and start enjoying unlimited calls, daily internet data and SMS services. You can also browse through our annual mobile recharge plans to get value for money with unlimited talk time and superfast internet. For greater convenience and uninterrupted service, set up Autopay so that you do not have to enter details every month and enjoy seamless connectivity.",
+    "prepaidSubHeadingTxt2": "That's not all, you have exciting benefits with prepaid plans, such as access to Netflix, Amazon Prime Video, Disney+ Hotstar, JioTunes, JioCinema, JioTV, and more. For endless entertainment, just select the most suitable unlimited data plans to stay connected. With that, you can enjoy lag-free video calls, stream your favorite web series and cricket matches non-stop, and even indulge in binge-watching reels on social media. Stay connected as well as stay entertained with Jio!",
+    "postpaidHeaderTxt": "Unlimited calls & SMS, International Roaming, and more with Jio Postpaid ",
+    "postpaidSubHeadingTxt1": "The Jio Postpaid plan is the one-stop solution for all your digital needs. Enjoy connected living with unlimited calls & SMS and high-speed internet through India’s only True 5G network. That's not all. You get a FREE subscription to the top OTT channels like Netflix, Amazon Prime, etc., and binge-watch all the trending content for FREE. Also, access our bouquet of premium Jio apps like JioCinema, JioTV, JioGames, JioNews, and more.",
+    "postpaidSubHeadingTxt2": "What's more, you can also share this digital bliss with your loved ones by adding multiple connections under one pack through family plans. Wait no more! Step into the world of Jio’s postpaid experiences today. Order your new postpaid SIM online and get it home-delivered for FREE.",
+    "fiberPrepaidHeaderTxt": "Unlimited data with JioFiber Prepaid plans",
+    "fiberPrepaidSubHeadingTxt1": "Connected living becomes effortlessly smooth with JioFiber Prepaid plans. Along with superfast internet offering symmetrical upload and download speeds, you also enjoy unlimited data and long validity. It is perfect for work, binge sessions, gaming, video calls, and everything in between.",
+    "fiberPrepaidSubHeadingTxt2": "Simply recharge with Wi-Fi packages that best suit your digital lifestyle—based on data usage, budget, or validity—and make truly unlimited calls. Searching for a low-cost broadband option? Choose from our best home Wi-Fi plans, offering incredible value and faster connectivity at attractive prices. You can also save more by opting for long-term unlimited data Wi-Fi plans for your home or office.",
+    "fiberPrepaidSubHeadingTxt3": "If monthly billing works better for you, Jio offers convenient, easy-to-manage Wi-Fi charges so you can control your spending the way you like. Explore broadband plans, compare pricing, and pick the most popular recharge option to get the most out of your connection.And here’s a highlight you don’t want to miss: customers with a Jio Set Top Box enjoy FREE access to top OTT platforms on select plans, along with great Wi-Fi monthly benefits.",
+    "fiberPostpaidHeaderTxt": "Unlimited entertainment with JioFiber Postpaid plans",
+    "fiberPostpaidSubHeadingTxt1": "With delightful JioFiber Postpaid plans, you unlock the digital benefits of a FREE 4K set-top box. Besides the latest blockbusters, on-demand TV with 550+ channels, and superfast internet up to 1,000 Mbps speed, you also enjoy unlimited data and FREE video calls.These plans also offer exceptional value when compared to the typical Wi-Fi cost per month in India, making them a smart choice for homes that want more for less.",
+    "fiberPostpaidSubHeadingTxt2": "What's more, you can share photos, videos, and documents on multiple devices and keep an eye on your premises when you are away through CCTV cameras using the JioHome app. Also, get access to premium Jio apps like JioTV+, JioGames, JioJoin, JioPhotos, and much more.",
+    "fiberPrepaidPlansUserHelpfulCTAs": [
+        {
+            "toBeShown": false,
+            "headerTitle": "Can't decide which plan is best for you?",
+            "headerSubText": "Here's the 'Plan Finder' to help you.",
+            "redirectUrl": "https://www.jio.com/fiber/choose-best-broadband-plan",
+            "gtmTextValue": "Plan predictor card",
+            "iconImgName": "needHelpIcon.svg"
+        },
+        {
+            "toBeShown": true,
+            "headerTitle": "Confused between 2-3 plans?",
+            "headerSubText": "Try the 'Plan Comparison Tool' to decide.",
+            "redirectUrl": "https://www.jio.com/selfcare/compare-plans/fiber/prepaid/",
+            "gtmTextValue": "Plan comparision card",
+            "iconImgName": "comparePlansIcon.svg"
+        }
+    ],
+    "fiberPostpaidPlansUserHelpfulCTAs": [
+        {
+            "toBeShown": false,
+            "headerTitle": "Can't decide which plan is best for you?",
+            "headerSubText": "Here's the 'Plan Finder' to help you.",
+            "redirectUrl": "https://www.jio.com/fiber/choose-best-broadband-plan",
+            "gtmTextValue": "Plan predictor card",
+            "iconImgName": "needHelpIcon.svg"
+        },
+        {
+            "toBeShown": true,
+            "headerTitle": "Confused between 2-3 plans?",
+            "headerSubText": "Try the 'Plan Comparison Tool' to decide.",
+            "redirectUrl": "https://www.jio.com/selfcare/compare-plans/fiber/postpaid/",
+            "gtmTextValue": "Plan comparision card",
+            "iconImgName": "comparePlansIcon.svg"
+        }
+    ],
+    "faqDisplay": "No",
+    "getMobilePrepaidFaqs": [
+        {
+            "url": "https://www.jio.com/featuredfaqs-1"
+        }
+    ],
+    "getMobilePostpaidFaqs": [
+        {
+            "url": "https://www.jio.com/qar/faq.get.json.form?pubId=19&keyword=tcm:19-37343-1024"
+        }
+    ],
+    "getFiberPrepaidFaqs": [
+        {
+            "url": "https://www.jio.com/featuredfaqs-1"
+        }
+    ],
+    "getFiberPostpaidFaqs": [
+        {
+            "url": "https://www.jio.com/qar/faq.get.json.form?pubId=19&keyword=tcm:19-37343-1024"
+        }
+    ],
+    "plansKeyPoints": [
+        {
+            "points": "If you’re activating the International Roaming (or IR) pack for the first time, ensure your number is connected to Jio network."
+        },
+        {
+            "points": "To reduce data usage, turn off or restrict background apps that refresh or update automatically."
+        },
+        {
+            "points": "<div class='pkv-search-answer-truncate'><div>To enjoy Wi-Fi Calling benefits, enable Wi-FI Calling on your device. Before that, check <span style='color: #0a2885; font-weight: 700 !important'> <a href='https://www.jio.com/jcms/jio-wifi-calling' target='_blank'>here</a></span>  if your device is compatible.</div></div>"
+        },
+        {
+            "points": "Turn on your device when you reach your destination and ensure data roaming is switched on."
+        },
+        {
+            "points": "If not able to register your device with the roaming network automatically, select the available network manually."
+        }
+    ],
+    "keypointsRemember": "Key points to remember",
+    "displayVideo": "No",
+    "seeVideo": "Watch video",
+    "videoUrl": "https://myjiostatic.cdn.jio.com/jio/welcome-page/Jio-Dhan-Dhana.mp4",
+    "InternationalRoamingPlans": "International Roaming plans",
+    "moreInfo": {
+        "mobility": {
+            "prepaid": {
+                "direction": "downward",
+                "planDetails": [
+                    {
+                        "type": "linknew",
+                        "url": "https://myjiostatic.cdn.jio.com/jio/plan/Mobility-Prepaid-Plan-Vouchers.pdf",
+                        "label": "Plan Vouchers"
+                    },
+                    {
+                        "type": "modal",
+                        "label": "T&C",
+                        "content": "tncMobilePrepaid"
+                    }
+                ],
+                "In-Flight Packs": [
+                    {
+                        "type": "modal",
+                        "content": "inFlightNotesPrepaid",
+                        "label": "Notes"
+                    },
+                    {
+                        "type": "linknew",
+                        "url": "https://www.jio.com/jcms/en-in/in-flight-service-terms-and-conditions/",
+                        "label": "In-Flight service T&C"
+                    }
+                ],
+                "ISD": [
+                    {
+                        "type": "modal",
+                        "content": "tncMobilePrepaid",
+                        "label": "T&C"
+                    }
+                ],
+                "IR Wi-Fi Calling": [
+                    {
+                        "type": "linknew",
+                        "url": "https://www.jio.com/jcms/en-in/wi-fi-calling-terms-and-conditions/",
+                        "label": "International WiFi Calling T&C"
+                    }
+                ]
+            },
+            "postpaid": {
+                "direction": "downward",
+                "planDetails": [
+                    {
+                        "type": "linknew",
+                        "url": "https://myjiostatic.cdn.jio.com/jio/plan/Mobility-Postpaid-Plans.pdf",
+                        "label": "Plans"
+                    },
+                    {
+                        "type": "modal",
+                        "label": "T&C",
+                        "content": "tncMobilePostpaid"
+                    }
+                ],
+                "In-Flight Packs": [
+                    {
+                        "type": "modal",
+                        "content": "inFlightNotesPostpaid",
+                        "label": "Notes"
+                    },
+                    {
+                        "type": "linknew",
+                        "url": "https://www.jio.com/jcms/en-in/in-flight-service-terms-and-conditions/",
+                        "label": "In-Flight service T&C"
+                    }
+                ],
+                "ISD": [
+                    {
+                        "type": "modal",
+                        "content": "tncMobilePostpaid",
+                        "label": "T&C"
+                    }
+                ],
+                "IR Wi-Fi Calling": [
+                    {
+                        "type": "linknew",
+                        "url": "https://www.jio.com/jcms/en-in/wi-fi-calling-terms-and-conditions/",
+                        "label": "International WiFi Calling T&C"
+                    }
+                ]
+            },
+            "International Roaming plans": [
+                {
+                    "type": "modal",
+                    "content": "irNotes",
+                    "label": "Notes"
+                },
+                {
+                    "type": "linknew",
+                    "url": "https://myjiostatic.cdn.jio.com/jio/plan/IR-Standard-PayGo-Rates.pdf",
+                    "label": "Standard PayGo Rates"
+                },
+                {
+                    "type": "linknew",
+                    "url": "https://www.jio.com/jcms/en-in/wi-fi-calling-terms-and-conditions/",
+                    "label": "International WiFi Calling T&C"
+                },
+                {
+                    "type": "linknew",
+                    "url": "https://www.jio.com/jcms/en-in/terms-conditions-international-roaming/",
+                    "label": "IR Plans T&C"
+                },
+                {
+                    "type": "linknew",
+                    "url": "https://www.jio.com/help/faq/mobile/international-services/prepaid-ir-pack-&-pricing/",
+                    "label": "FAQ"
+                }
+            ],
+            "fiberprepaid": {
+                "direction": "downward",
+                "planDetails": [
+                    {
+                        "type": "linknew",
+                        "url": "https://myjiostatic.cdn.jio.com/jio/plan/FTTX-Prepaid-Plan-Voucher.pdf",
+                        "label": "Plan Voucher"
+                    },
+                    {
+                        "type": "linknew",
+                        "url": "https://myjiostatic.cdn.jio.com/jio/plan/JioFIber-ISD-Packs-21072020_1.pdf",
+                        "label": "ISD Packs"
+                    },
+                    {
+                        "type": "modal",
+                        "label": "T&C",
+                        "content": "tncFiberPrepaid"
+                    }
+                ]
+            },
+            "fiberpostpaid": {
+                "direction": "downward",
+                "planDetails": [
+                    {
+                        "type": "linknew",
+                        "url": "https://myjiostatic.cdn.jio.com/jio/plan/FTTX-Postpaid-Plan.pdf",
+                        "label": "Plans"
+                    },
+                    {
+                        "type": "linknew",
+                        "url": "https://myjiostatic.cdn.jio.com/jio/plan/JioFIber-ISD-Packs-21072020_1.pdf",
+                        "label": "ISD Packs"
+                    },
+                    {
+                        "type": "modal",
+                        "label": "T&C",
+                        "content": "tncFiberPostpaid"
+                    }
+                ]
+            },
+            "airfiberpostpaid": {
+                "direction": "downward",
+                "planDetails": [
+                    {
+                        "type": "linknew",
+                        "url": "https://myjiostatic.cdn.jio.com/jio/plan/FTTX-Postpaid-Plan.pdf",
+                        "label": "Plan packs"
+                    },
+                    {
+                        "type": "linknew",
+                        "label": "T&C",
+                        "url": "https://www.jio.com/jcms/en-in/fiber/jioairfiber-term-and-conditions/"
+                    }
+                ]
+            }
+        }
+    },
+    "displayFIFANotification": "true",
+    "FIFANotification": [
+        {
+            "countries": [
+                "SN",
+                "SC",
+                "MM"
+            ],
+            "notificationTitle": "<div><div><div><div><div>Please note that data services are not offered in Myanmar, Senegal and Seychelles.</div></div></div></div></div>",
+            "notificationCTA": "",
+            "popup": {
+                "fifaDetailsPopup": "",
+                "primaryCTA": "",
+                "primaryCTAUrl": "",
+                "secondaryCTA": ""
+            }
+        }
+    ],
+    "displayBannerNotification": "true",
+    "bannerNotification": [
+        {
+            "countries": [
+                "AU"
+            ],
+            "notificationTitle": "<div><div><div><div><div>According to the Australian Communications and Media Authority (ACMA) regulations, 4G VoLTE devices that cannot connect to Triple Zero (000) emergency services will not be allowed to connect to any network in Australia. In case you are travelling to Australia, you may use your SIM in a 4G VoLTE device, provided it supports emergency calls to Triple Zero (000) over 4G.</div></div></div></div></div>",
+            "notificationCTA": ""
+        }
+    ],
+    "IrCatTypes": [
+        {
+            "title": "ISD",
+            "iconName": "IcNumPad",
+            "subtitle": "Increase your credit limit to your desired amount & enjoy Jio services.",
+            "planName": "From ₹575",
+            "linkToUrl": "/plans/jio-isd-plans/"
+        },
+        {
+            "title": "International roaming",
+            "iconName": "IcBroadcast",
+            "subtitle": "Increase your credit limit to your desired amount & enjoy Jio services.",
+            "planName": "From ₹575",
+            "linkToUrl": "/plans/mobility/jio-international-roaming-plans/"
+        },
+        {
+            "title": "in-flight packs",
+            "iconName": "IcAirport",
+            "subtitle": "Increase your credit limit to your desired amount & enjoy Jio services.",
+            "planName": "From ₹575",
+            "linkToUrl": ""
+        }
+    ],
+    "proceedLabel": "Proceed",
+    "changePlanHeader": "Recharging for",
+    "pleaseNote": "Please Note",
+    "wishToContinue": "Do you wish to continue?",
+    "changePlanSubheader": [
+        "1. This pack will only work if your handset supports Wi-Fi Calling. ",
+        "2. This pack can be used to make outgoing calls to India and receive incoming calls.",
+        "3. Local outgoing calls and calls to other countries (except India) are NOT allowed in this pack."
+    ],
+    "subCategoryPopupToShow": [
+        {
+            "type": "IR Wi-Fi Calling",
+            "subCategory": [
+                "Wi-Fi Calling to India only Packs"
+            ]
+        }
+    ],
+    "moreInfoSpecialTypes": [
+        "In-Flight Packs",
+        "ISD",
+        "IR Wi-Fi Calling"
+    ],
+    "isdPlansNoteText": "",
+    "airfiberPostpaidRedirectUrl": "/selfcare/interest/airfiber",
+    "urspList": [
+        "jio true5g slice"
+    ],
+    "urspButtonLabel": "Get now",
+    "urspRedirectUrl": "/selfcare/login/",
+    "travelling": "Travelling to?",
+    "resultFor": "Results for ‘",
+    "resultForResults": "{{searchText}}",
+    "resultForResultsComma": "’",
+    "searchResultNotFound": "Your search - <b>{{searchText}}</b>  - did not match any results",
+    "searchHelper": "Try different keywords e.g 2.5 GB.day or 84 days",
+    "searchPlansTxt": "Search plans",
+    "searchIn": "Search in:",
+    "clearAllTxt": "Clear all",
+    "applyText": "Apply",
+    "suggestedSearch": [
+        {
+            "label": "90 days",
+            "type": "validity"
+        },
+        {
+            "label": "2 GB/day",
+            "type": "data"
+        },
+        {
+            "label": "365 days",
+            "type": "validity"
+        },
+        {
+            "label": "2.5 GB/day",
+            "type": "data"
+        },
+        {
+            "label": "84 days",
+            "type": "validity"
+        }
+    ],
+    "searchCustomFilters": [
+        {
+            "label": "Price",
+            "key": "price",
+            "isChecked": false
+        },
+        {
+            "label": "Data",
+            "key": "data",
+            "isChecked": false
+        },
+        {
+            "label": "Validity",
+            "key": "validity",
+            "isChecked": false
+        },
+        {
+            "label": "OTT",
+            "key": "ott",
+            "isChecked": false
+        }
+    ],
+    "filterPopularCountries": "Popular Countries",
+    "filterPopularCountriesSubTex": "You can select upto 10 countries to activate IR Pack.",
+    "filterAllCountries": "All Countries",
+    "categoriesTitle": "Categories",
+    "uhOh": "Uh-oh",
+    "recommendedPlanscheckOn": true,
+    "blueThemeTxt": "sky_midnight",
+    "goldThemeTxt": "warm_gold",
+    "whiteThemeCheck": true
+}
